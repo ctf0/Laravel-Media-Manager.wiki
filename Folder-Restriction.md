@@ -17,4 +17,6 @@ when you include the manager partial, set a variable `path` equal to the path yo
 @include('MediaManager::_partial', ['path'=>'users/admin/pdfs'])
 ```
 
-and now the manager will open the folder `pdfs` directly and display its content like normal.
+Now the manager will open the folder `pdfs` & display its content like normal while ignoring other folders.
+
+> note that user can't navigate to any directory and will only be restricted to that folder content.
