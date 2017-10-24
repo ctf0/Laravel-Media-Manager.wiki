@@ -73,7 +73,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 > now we have a couple of info you need to know about
 >  + 1st: each time you select a file inside the manager, an event will fire with the full path of that file, so now we can catch it inside our component and display a preview like above.
 >
->  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if its not open.
+>  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
 >
 >  + 3rd: we use `setTimeout` when toggling the manager on to avoid console errors for the animationg event, it wont make any difference in the ux but i prefer to keep my console clean.
 
