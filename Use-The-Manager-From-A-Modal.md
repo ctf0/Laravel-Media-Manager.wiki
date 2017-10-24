@@ -88,4 +88,4 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 @endif
 ```
 
-and now if the `$no_bulk` is available that condition will fire & if not it will work as usual. 
+and now if the `$no_bulk` is available that condition will fire & if not no changes will be made. 
