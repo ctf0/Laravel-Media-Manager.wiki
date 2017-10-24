@@ -75,7 +75,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >
 >  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
 >
->  + 3rd: we use `setTimeout` when toggling the manager on to avoid console errors for the animation event, it won't make any difference in the ux but i prefer to keep the console clean.
+>  + 3rd: we use `setTimeout` when toggling the manager on to make sure vue has finished rendering the component.
 
 
 ## Because we are now using the manager as a partial instead of full page, it means you can restrict any of the manager options through passing an array of options, ex.
