@@ -19,4 +19,4 @@ when you include the manager partial, set a variable `path` equal to the path yo
 
 Now the manager will open the folder `pdfs` & display its content like normal while ignoring other folders.
 
-> note that user can't navigate to any directory and will only be restricted to that folder content.
+> now the user won't be able to navigate to any other directory and will only be restricted to that folder content.
