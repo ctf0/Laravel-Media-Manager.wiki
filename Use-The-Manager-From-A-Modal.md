@@ -76,8 +76,9 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >
 >  + 3rd: we use `setTimeout` when toggling the manager on to make sure vue has finished rendering the component.
 
+---
 
-## Because we are now using the manager as a partial instead of full page, it means you can restrict any of the manager options through passing an array of options, ex.
+### Because we are now using the manager as a partial instead of full page, it means you can limit any of the manager options through passing an array of options, ex.
 ```blade
 @include('MediaManager::_partial', ['no_bulk'=>true])
 
