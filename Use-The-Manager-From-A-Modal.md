@@ -2,7 +2,7 @@ starting from v2 you will be able to use the manager from within a modal, this e
 
 and here's a small example on how easy to get it to work.
 
-- create a vue component to wrap around the manager
+- create a vue component to wrap the manager
 ```vue
 <script>
 export default {
