@@ -19,7 +19,7 @@ export default {
         })
     },
     methods: {
-        toggleModal(selector = null) {
+        toggleModal() {
             this.showModal = !this.showModal
         },
     },
