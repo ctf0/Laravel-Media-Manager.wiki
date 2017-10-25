@@ -25,13 +25,13 @@ export default {
     },
     watch: {
         showModal(val) {
-            if (val === true) {
-                return setTimeout(() => {
-                    EventHub.fire('modal-show')
-                }, 100)
+            if (val === false) {
+                return EventHub.fire('modal-hide')
             }
 
-            EventHub.fire('modal-hide')
+            setTimeout(() => {
+                EventHub.fire('modal-show')
+            }, 100)
         }
     },
     render () {}
