@@ -20,20 +20,19 @@ export default {
     },
     methods: {
         toggleModal(selector = null) {
-            if (!selector) {
-                $('#media').removeClass('is-active')
-                this.showModal = false
-
-                return EventHub.fire('modal-hide')
+            this.showModal = !this.showModal
+        },
+    },
+    watch: {
+        showModal(val) {
+            if (val === true) {
+                return setTimeout(() => {
+                    EventHub.fire('modal-show')
+                }, 100)
             }
 
-            this.showModal = true
-
-            setTimeout(() => {
-                $(selector).addClass('is-active')
-                EventHub.fire('modal-show')
-            }, 100)
-        },
+            EventHub.fire('modal-hide')
+        }
     },
     render () {}
 }
@@ -53,13 +52,13 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
     <img :src="selectedFile">
 
     {{-- toggle modal --}}
-    <button class="button" @click="toggleModal('#media')">toggle modal</button>
+    <button class="button" @click="toggleModal()">toggle modal</button>
 
     {{-- manager --}}
     <div class="field" v-if="showModal">
-        <div class="modal animated fadeIn" id="media">
+        <div class="modal animated fadeIn is-active">
             <div class="modal-background" @click="toggleModal()"></div>
-            <div class="modal-content animated fadeInDown">
+            <div class="modal-content animated fadeInDown" style="width: 65%; margin-top: 5%;">
                 <div class="box">
                     @include('MediaManager::_partial')
                 </div>
