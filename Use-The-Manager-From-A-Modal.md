@@ -44,17 +44,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
     <button class="button" @click="toggleModal()">toggle modal</button>
 
     {{-- manager --}}
-    <div class="field" v-if="showModal">
-        <div class="modal animated fadeIn is-active">
-            <div class="modal-background" @click="toggleModal()"></div>
-            <div class="modal-content animated fadeInDown" style="width: 65%; margin-top: 5%;">
-                <div class="box">
-                    @include('MediaManager::_partial')
-                </div>
-            </div>
-            <button class="modal-close is-large" @click="toggleModal()"></button>
-        </div>
-    </div>
+    @include('MediaManager::_modal')
 </example-comp>
 ```
 
@@ -62,12 +52,16 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >  + 1st: each time you select a file inside the manager, an event will fire with the full path of that file, so now we can catch it inside our component and display a preview like above.
 >
 >  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
+>
+>  +3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, this is useful incase you need to catch any of its operations.
 
 ---
 
 ### Because we are now using the manager as a partial instead of full page, it means you can limit any of the manager options through passing an array of options, ex.
 ```blade
-@include('MediaManager::_partial', ['no_bulk'=>true])
+@include('MediaManager::_manager', ['no_bulk'=>true])
+// or
+@include('MediaManager::_modal', ['no_bulk'=>true])
 
 // and inside the partial use it like
 @if (!isset($no_bulk))
@@ -75,4 +69,5 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 @endif
 ```
 
-and now if the `$no_bulk` is available that condition will fire & if not no changes will be made. 
+- and now if the `$no_bulk` is available ? that condition will fire & if not, no changes will be made.
+- also note that when passing arguments through the `_modal` partial, it will automatically be passed to `_manager` so the usage remains the same.
