@@ -53,7 +53,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >
 >  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
 >
->  +3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, this is useful incase you need to catch any of its operations.
+>  + 3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, this is useful incase you need to catch any of its operations.
 
 ---
 
