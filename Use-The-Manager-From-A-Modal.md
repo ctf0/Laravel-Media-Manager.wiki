@@ -23,17 +23,6 @@ export default {
             this.showModal = !this.showModal
         },
     },
-    watch: {
-        showModal(val) {
-            if (val === false) {
-                return EventHub.fire('modal-hide')
-            }
-
-            setTimeout(() => {
-                EventHub.fire('modal-show')
-            }, 100)
-        }
-    },
     render () {}
 }
 </script>
@@ -73,8 +62,6 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >  + 1st: each time you select a file inside the manager, an event will fire with the full path of that file, so now we can catch it inside our component and display a preview like above.
 >
 >  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
->
->  + 3rd: we use `setTimeout` when toggling the manager on to make sure vue has finished rendering the component.
 
 ---
 
