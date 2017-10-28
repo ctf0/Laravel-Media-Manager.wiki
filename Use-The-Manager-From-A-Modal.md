@@ -37,14 +37,16 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 
 ```blade
 <example-comp inline-template>
-    {{-- preview --}}
-    <img :src="selectedFile">
+    <div>
+        {{-- preview --}}
+        <img :src="selectedFile">
 
-    {{-- toggle modal --}}
-    <button class="button" @click="toggleModal()">toggle modal</button>
+        {{-- toggle modal --}}
+        <button class="button" @click="toggleModal()">toggle modal</button>
 
-    {{-- manager --}}
-    @include('MediaManager::_modal')
+        {{-- manager --}}
+        @include('MediaManager::_modal')
+    </div
 </example-comp>
 ```
 
