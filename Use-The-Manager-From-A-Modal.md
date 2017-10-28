@@ -1,3 +1,8 @@
+> ## Update<br>
+> to make things easier, a [mixin](https://vuejs.org/v2/guide/mixins.html#ad) was added so you can instantly get the modal up & ready inside any component.
+
+<br>
+
 starting from v2 you will be able to use the manager from within a modal, this enables much more flexibility & transform the package into a true media manager for all of your website content. 
 
 and here's a small example on how easy to get it to work.
@@ -27,13 +32,25 @@ export default {
 }
 </script>
 ```
+> using the new mixin
+```vue
+import MediaModal from './path/to/vendor/MediaManager/js/mixins/modal'
+
+<script>
+export default {
+    name: 'example-comp',
+    mixins: [MediaModal],
+    render () {}
+}
+</script>
+```
 
 - register the component
 ```js
 Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 ```
 
-- the blade view
+- the view
 
 ```blade
 <example-comp inline-template>
