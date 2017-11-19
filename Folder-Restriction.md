@@ -14,9 +14,7 @@ root "/"
 when you include the manager partial, set a variable `path` equal to the path you want to access directly, ex..
 
 ```blade
-@include('MediaManager::_partial', ['path'=>'users/admin/pdfs'])
+@include('MediaManager::_manager', ['path'=>'users/admin/pdfs'])
 ```
 
-Now the manager will open the folder `pdfs` & display its content like normal while ignoring other folders.
-
-> now the user won't be able to navigate to any other directory and will only be restricted to that folder content.
+Now the manager will automatically start at the folder `pdfs`, also the user won't be able to navigate up to any other directory and will only be restricted to that folder content.
