@@ -8,6 +8,7 @@ starting from v2 you will be able to use the manager from within a modal, this e
 and here's a small example on how easy to get it to work.
 
 - create a vue component to wrap the manager
+> old way
 ```vue
 <script>
 export default {
@@ -32,7 +33,7 @@ export default {
 }
 </script>
 ```
-> using the new mixin
+> new way "using the new mixin"
 ```vue
 import MediaModal from './path/to/vendor/MediaManager/js/mixins/modal'
 
