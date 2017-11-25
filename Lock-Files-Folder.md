@@ -1,4 +1,4 @@
-A new option for locking file/folder was added which basically disable **move/rename/delete** for that item.
+A new option for locking file/folder was added which basically disable **move/rename/delete** for that item, if the item was a `folder` you won't be able to move items into it as well.
 
 > ### Notes
 
