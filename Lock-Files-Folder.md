@@ -2,6 +2,16 @@ A new option for locking file/folder was added which basically disable **move/re
 
 > ### Notes
 
+- make sure whatever storage disk u use, have a url property ex `public disk`
+```php
+'public' => [
+    'driver'     => 'local',
+    'root'       => storage_path('app/public'),
+    'url'        => env('APP_URL') . '/storage',
+    'visibility' => 'public',
+],
+```
+
 - each time you lock/unlock an item, an ajax request is made to the server to update the locked items list "if you have better option am all ears 👂".
 
 - locking a folder doesnt lock its content, which means you can still do any operation on any of its childs.
