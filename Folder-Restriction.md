@@ -1,3 +1,7 @@
+> ### Update
+> after latest updates, restricting to nested path is no longer possible.
+> so now you should only restrict to first level only ex.`users` otherwise you will get errors.
+
 so let's say you have different groups of users on your website & you want to enable the manager to each group while restricting the access to the folders, ex..
 
 ```
@@ -5,8 +9,8 @@ root "/"
   |_users
     |_admin
       |_pdfs
-    |_clients
-    |_others
+  |_clients
+  |_others
 ```
 
 ## Well Now It's Possible 💪 👯 🔥 
