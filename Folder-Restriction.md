@@ -1,11 +1,11 @@
-> ### Update
-after latest updates, restricting to nested path is no longer possible, so for now you should restrict to first level only ex.
-```blade
-@include('MediaManager::_manager', ['path'=>'users'])
-```
-otherwise you will get errors.
+> ## Update<br>
+> after latest updates, restricting to nested path is no longer possible, so for now you should restrict to first level only ex.
+> ```blade
+> @include('MediaManager::_manager', ['path'=>'users'])
+> ```
+> otherwise you will get errors.
 
----
+<br>
 
 so let's say you have different groups of users on your website & you want to enable the manager to each group while restricting the access to the folders, ex..
 
