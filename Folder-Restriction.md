@@ -3,7 +3,8 @@
 > ```blade
 > @include('MediaManager::_manager', ['path'=>'users'])
 > ```
-> otherwise you will get errors.
+> you can still use nested path like b4 but operations like `open folder, move, upload` will give errors,
+> so its better to be avoided for now.
 
 <br>
 
