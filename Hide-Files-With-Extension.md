@@ -4,10 +4,10 @@ incase you want to hide some files from the manager.
 so same as **Folder Restriction**, you will pass a param with the extensions you want to restrict/hide
 
 ```blade
-@include('MediaManager::_manager', ['ext'=>['svg']])
+@include('MediaManager::_manager', ['hideExt'=>['svg']])
 
 // or with path restriction too
-@include('MediaManager::_manager', ['path'=>'users', 'ext'=>['svg']])
+@include('MediaManager::_manager', ['path'=>'users', 'hideExt'=>['svg']])
 ```
 
 \\\ **Note** that the passed param have to be an `array` of items <u>not</u> a string.
