@@ -1,7 +1,7 @@
 incase you want to hide some files from the manager.
 > **This is not** the same as the global file ignore pattern in the config, rather it's made so you can dynamically hide files from the end user.
 
-so same as **Folder Restriction**, you will pass a param with the extensions you want to restrict/hide
+so same as **Folder Restriction**, you will pass a param with the extensions you want to hide
 
 ```blade
 @include('MediaManager::_manager', ['hideExt'=>['svg']])
