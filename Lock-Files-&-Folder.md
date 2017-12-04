@@ -19,3 +19,13 @@ however if you want to lock all of its content as well, then
   - navigate into the folder 
   - select all of its files 
   - lock all of them.
+
+- if you have an `unlocked` folder with `locked` content, removing that folder will also remove all of its content, ex.
+  ```
+  |_one 'not locked'
+    |_two 'locked'
+    |_a.png 'locked'
+    |_etc.. 'locked'
+  ```
+
+  removing the parent folder **"one"** will remove all of its descendants as well.
