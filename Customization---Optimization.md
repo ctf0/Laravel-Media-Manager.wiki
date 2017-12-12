@@ -12,10 +12,6 @@ add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf
 
 <br>
 
----
-
-<br>
-
 # Optimization
 
 > if you don't care about the animation for **( loading files / ajax call failed / no files found / no search items found )**
