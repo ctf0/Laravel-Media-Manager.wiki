@@ -1,1 +1,1 @@
-Welcome to the Laravel-Media-Manager wiki!
+Welcome to the infamous wiki!
