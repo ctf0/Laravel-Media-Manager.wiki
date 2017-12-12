@@ -1,4 +1,12 @@
-A new option for locking file/folder was added which basically disable **move/rename/delete** for that item, if the item was a `folder` you won't be able to move items into it as well.
+>&nbsp;
+> ### SqLite Must Be Installed.
+>&nbsp;
+
+<br>
+
+A new option for locking file/folder was added which basically disable **move/rename/delete** for that item, if the item was a `folder` you won't be able to move items into it as well **BUT** you still can move to its nested folders.
+
+<br>
 
 > ### Notes
 
@@ -18,4 +26,4 @@ however if you want to lock all of its content as well, then
     |_etc.. 'locked'
   ```
 
-  removing the parent folder **"one"** will remove all of its descendants as well.
+  so removing the parent folder **"one"** will remove all of its descendants as well.
