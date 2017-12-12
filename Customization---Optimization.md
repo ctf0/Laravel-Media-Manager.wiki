@@ -1,4 +1,4 @@
-# Placement
+# Manager Order
 
 > to change the sidebar location from "right > left" or vise versa
 
