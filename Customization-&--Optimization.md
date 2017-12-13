@@ -26,7 +26,7 @@ you can simply comment out this line [require('./events')](https://github.com/ct
 inside [_manager.blade.php](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php), remove any element with `bounty` tag and use the inner value directly, ex.
 ```vue
 // before
-<bounty :value="allItemsCount"></bounty>
+<bounty :value="allItemsCount" />
 
 // after
 @{{ allItemsCount }}
