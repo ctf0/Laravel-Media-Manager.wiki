@@ -30,3 +30,12 @@ inside [_manager.blade.php](https://github.com/ctf0/Laravel-Media-Manager/blob/m
 
 // after
 @{{ allItemsCount }}
+```
+
+<br>
+
+> to keep the package as small as possible, the upload panel bg "patterns" folder now have only one image
+
+other images are moved to [patterns branch](https://github.com/ctf0/Laravel-Media-Manager/tree/patterns).
+
+you can also download & add as many more as you want to your setup inside _**"public/assets/vendor/MediaManager/patterns"**_ and the manager will pick them up.
