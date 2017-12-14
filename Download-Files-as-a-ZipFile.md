@@ -22,3 +22,5 @@ also to make things easier, the zip file will be named after the current folder 
 ## Notes
 
 - because the zip file is created into the memory first, its highly recommended you check [JSZip Performances/limitations](https://stuk.github.io/jszip/documentation/limitations.html)
+
+- for big files, where memory is an issue you may wanna check https://github.com/Stuk/jszip/issues/308
