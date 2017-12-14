@@ -1,4 +1,4 @@
-currently we have only one way to download files, but when you try to download a multiple items, your download folder quickly becomes a miss.
+currently we have only one way to download files, but when you try to download a multiple items, your machine/device downloads folder quickly becomes a mess.
 
 so to solve that, we now have 2 options for downloading files
 
