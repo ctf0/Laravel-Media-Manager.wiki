@@ -82,7 +82,20 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >  + 2nd: inside `MediaManager::_modal` we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
 >
 >  + 3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, so the experience remains the same whether you use the manager in stand-alone or modal.
+<br>
 
+also with the new `mixin` you have an extra `prop` in case you have an old image **"for example when editing an article and you want to show the old image"**, so you can pass it like
+```vue
+<example-comp inline-template old="{{ $article->cover }}">
+   // ...
+</example-comp>
+
+// or using the old input value
+// https://laravel.com/docs/5.5/requests#old-input
+<example-comp inline-template old="{{ old('cover') }}">
+   // ...
+</example-comp>
+```
 ---
 
 ### Because we are now using the manager as a partial instead of full page, it means you can limit any of the manager options through passing an array of options, ex.
