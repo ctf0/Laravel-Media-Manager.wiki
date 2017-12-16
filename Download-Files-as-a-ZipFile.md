@@ -24,3 +24,11 @@ also to make things easier, the zip file will be named after the current folder 
 - because the zip file is created into the memory first, its highly recommended you check [JSZip Performances/limitations](https://stuk.github.io/jszip/documentation/limitations.html)
 
 - for big files, where memory is an issue you may wanna check https://github.com/Stuk/jszip/issues/308
+
+## Test
+
+browser: Chrome v63.0.3239.84
+files_no: 24  
+size: 109.6 MB  
+time to zip: 1.88 min  
+zip size: 102.1 MB
