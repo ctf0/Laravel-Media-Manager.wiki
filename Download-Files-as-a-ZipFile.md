@@ -27,7 +27,7 @@ also to make things easier, the zip file will be named after the current folder 
 
 ## Test
 
-browser: Chrome v63.0.3239.84
+browser: Chrome v63.0.3239.84  
 files_no: 24  
 size: 109.6 MB  
 time to zip: 1.88 min  
