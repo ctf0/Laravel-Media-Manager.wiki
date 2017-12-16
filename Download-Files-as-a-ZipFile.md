@@ -5,7 +5,7 @@ so to solve that, we now have 2 options for downloading files
 - 1- you can download separate files like normal.
 - 2- download selected files as a **.zip** file.
 
-if you decided to go with the second option, you will need to install a couple of extra packages
+if you decided to go with the second option, you will need to install a couple of extra packages "will add about extra 600kb to manager.js file"
 
 ```bash
 yarn add file-saver jszip jszip-utils
