@@ -71,9 +71,9 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 > now we have a couple of info you need to know about
 >  + 1st: each time you select a file inside the manager, an event will fire with the full path of that file, so now we can catch it inside our component and display a preview like above.
 >
->  + 2nd: we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
+>  + 2nd: inside `MediaManager::_modal` we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
 >
->  + 3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, this is useful incase you need to catch any of its operations.
+>  + 3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, so the experience remains the same whether you use the manager in stand-alone or modal.
 
 ---
 
