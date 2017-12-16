@@ -35,9 +35,9 @@ export default {
 ```
 > new way "using the new mixin"
 ```vue
+<script>
 import MediaModal from './path/to/vendor/MediaManager/js/mixins/modal'
 
-<script>
 export default {
     name: 'example-comp',
     mixins: [MediaModal],
