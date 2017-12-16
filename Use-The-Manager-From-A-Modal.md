@@ -45,11 +45,13 @@ export default {
 }
 </script>
 ```
+<br>
 
 - register the component
 ```js
 Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 ```
+<br>
 
 - the view
 
@@ -60,10 +62,16 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
         <img :src="selectedFile">
 
         {{-- toggle modal --}}
-        <button class="button" @click="toggleModal()">toggle modal</button>
+        <button @click="toggleModal()">open media manager</button>
 
         {{-- manager --}}
         @include('MediaManager::_modal')
+
+        {{-- to use with a form --}}
+        <form action="..." method="...">
+            <input type="hidden" :value="selectedFile"/>
+            // ...
+        </form>
     </div
 </example-comp>
 ```
