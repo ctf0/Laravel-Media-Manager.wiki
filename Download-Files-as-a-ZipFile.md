@@ -5,30 +5,10 @@ so to solve that, we now have 2 options for downloading files
 - 1- you can download separate files like normal.
 - 2- download selected files as a **.zip** file.
 
-if you decided to go with the second option, you will need to install a couple of extra packages "will add about extra 600kb to manager.js file"
-
-```bash
-yarn add file-saver jszip jszip-utils
-// or
-npm install file-saver jszip jszip-utils --save
-```
-
-and that's it, we already took care of everything else & if none of those packages is found we will fallback to the default separate file saving.
-
-also to make things easier, the zip file will be named after the current folder name or “media_manager” if you were at the root.
-
-<br>
+starting from `v2.3.6`, any folders or multi selected files will be compressed & streamed/downloaded.
 
 ## Notes
 
-- because the zip file is created into the memory first, its highly recommended you check [JSZip Performances/limitations](https://stuk.github.io/jszip/documentation/limitations.html)
-
-- for big files, where memory is an issue you may wanna check https://github.com/Stuk/jszip/issues/308
-
-## Test
-
-browser: Chrome v63.0.3239.84  
-files_no: 24  
-size: 109.6 MB  
-time to zip: 1.88 min  
-zip size: 102.1 MB
+- we don't persist the folder structure when we zip a folder with nested directories,  
+rather we list all of its nested files & put them all into the same level,  
+however if you still want the same structure, you're better off zipping each nested folder contents on its own.
