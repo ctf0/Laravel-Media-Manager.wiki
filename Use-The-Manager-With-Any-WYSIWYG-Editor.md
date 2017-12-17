@@ -14,10 +14,12 @@
 tinymce.init({
   // ...
   file_browser_callback(field_name, url, type, win) {
-      $('.__Inmodal-editor').click()
-      EventHub.listen('file_selected', (path) => {
-          win.document.getElementById(field_name).value = path
-      })
+    let field = win.document.getElementById(field_name)
+    $('.__Inmodal-editor').click()
+
+    EventHub.listen('file_selected', (path) => {
+      if (field) field.value = path
+    })
   }
 });
 
@@ -25,10 +27,12 @@ tinymce.init({
 tinymce.overrideDefaults({
   // ...
   file_browser_callback(field_name, url, type, win) {
-      $('.__Inmodal-editor').click()
-      EventHub.listen('file_selected', (path) => {
-          win.document.getElementById(field_name).value = path
-      })
+    let field = win.document.getElementById(field_name)
+    $('.__Inmodal-editor').click()
+
+    EventHub.listen('file_selected', (path) => {
+      if (field) field.value = path
+    })
   }
 });
 ```
