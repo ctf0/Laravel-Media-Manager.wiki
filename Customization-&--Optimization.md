@@ -45,11 +45,3 @@ you can also download & add as many more as you want to your setup inside _**"pu
 > when you change the storage disk
 
 make sure to clear manager local-storage item to avoid errors of previously visited folders which is not available.
-
-<br>
-
-> using the manager with a cloud disk ex.**"Amazon S3"**
-
-sadly that the maximum ajax timeout for both `chrome & firefox` is **1 minute** & believe it or not **Safari** seems to be the only one that respects the timeout we set _**"which is 1 hour"**_.
-
-so this is not an issue related to the manager, but a browser limitation 😞.
