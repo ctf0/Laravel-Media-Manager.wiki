@@ -39,3 +39,9 @@ inside [_manager.blade.php](https://github.com/ctf0/Laravel-Media-Manager/blob/m
 other images are moved to [patterns branch](https://github.com/ctf0/Laravel-Media-Manager/tree/patterns).
 
 you can also download & add as many more as you want to your setup inside _**"public/assets/vendor/MediaManager/patterns"**_ and the manager will pick them up.
+
+<br>
+
+> when you change the storage disk
+
+make sure to clear manager local-storage item to avoid errors of previously visited folders which is not avaialable.
