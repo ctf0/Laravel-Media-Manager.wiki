@@ -10,7 +10,8 @@ add `__stack-files-reverse` class to the manager [wrapping div](https://github.c
 
 add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L23) 
 
----
+<br>
+<br>
 
 # Optimization
 
