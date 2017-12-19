@@ -45,3 +45,9 @@ you can also download & add as many more as you want to your setup inside _**"pu
 > when you change the storage disk
 
 make sure to clear manager local-storage item to avoid errors of previously visited folders which is not available.
+
+<br>
+
+> when using the manager with a cloud storage
+
+you may get a timeout because of `nginx/apache` execution time which max to **30 seconds**, so to avoid that make sure to change the timeout value to something like `300` which is equal to 5 mins, or more if your connection is slow.
