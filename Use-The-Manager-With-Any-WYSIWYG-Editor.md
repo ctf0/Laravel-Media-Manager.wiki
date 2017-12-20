@@ -1,6 +1,6 @@
 - include the manager partial at the same page where you have your editor
 ```blade
-@include('MediaManager::_editor')
+@include('MediaManager::extras._editor')
 ```
 <br>
 
