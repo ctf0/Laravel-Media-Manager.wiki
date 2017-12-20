@@ -65,7 +65,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
         <button @click="toggleModal()">open media manager</button>
 
         {{-- manager --}}
-        @include('MediaManager::_modal')
+        @include('MediaManager::extras._modal')
 
         {{-- to use with a form --}}
         <form action="..." method="...">
@@ -79,7 +79,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 > now we have a couple of info you need to know about
 >  + 1st: each time you select a file inside the manager, an event will fire with the full path of that file, so now we can catch it inside our component and display a preview like above.
 >
->  + 2nd: inside `MediaManager::_modal` we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
+>  + 2nd: inside `MediaManager::extras._modal` we need to use `v-if="showModal"` to prevent the manager shortcuts leaking into the parent view of the modal, otherwise using any of the shortcuts will trigger its event inside the modal even if it's not visible.
 >
 >  + 3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, so the experience remains the same whether you use the manager in stand-alone or modal.
 <br>
@@ -102,7 +102,7 @@ also with the new `mixin` you have an extra `prop` in case you have an old image
 ```blade
 @include('MediaManager::_manager', ['no_bulk'=>true])
 // or
-@include('MediaManager::_modal', ['no_bulk'=>true])
+@include('MediaManager::extras._modal', ['no_bulk'=>true])
 
 // and inside the partial use it like
 @if (!isset($no_bulk))
