@@ -43,9 +43,9 @@ you can also download & add as many more as you want to your setup inside _**"pu
 
 <br>
 
-> when you change the storage disk
+> when changing the storage disk
 
-make sure to clear manager local-storage item to avoid errors of previously visited folders which is not available.
+make sure to clear both `local storage & indexedDb` in the browser storage to avoid errors of previously visited folders which won't be available.
 
 <br>
 
