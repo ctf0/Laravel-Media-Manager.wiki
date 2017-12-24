@@ -51,3 +51,9 @@ make sure to clear both `local storage & indexedDb` in the browser storage to av
 > when using the manager with a cloud storage
 
 you may get a timeout because of `nginx/apache` execution time which max to **30 seconds**, so to avoid that make sure to change the timeout value to something like `300` which is equal to 5 mins, or more if your connection is slow.
+
+<br>
+
+> starting from `v2.4.0`, any call to the server will be cached
+
+this means that files loading could be 3x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.
