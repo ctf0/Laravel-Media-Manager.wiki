@@ -1,6 +1,5 @@
-up until now you were limited to what come pre-made with the package, but what if you wanted to do some extra operations to the uploaded file ?!!
+up until now you were limited to what come pre-made with the package, but what if you wanted to do some extra operations to the uploaded file ?!! for example  
 
-for example  
 **re-encode a video file,  
 convert an audio file,  
 change the width & height of an image,  
