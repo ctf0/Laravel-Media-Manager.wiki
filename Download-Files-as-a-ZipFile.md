@@ -5,8 +5,6 @@ so to solve that, we now have 2 options for downloading files
 - 1- you can download separate files like normal.
 - 2- download selected files as a **.zip** file.
 
-starting from `v2.3.6`, any folders or multi selected files will be compressed & streamed/downloaded.
-
 ## Notes
 
 - we don't persist the folder structure when we zip a folder with nested directories,  
