@@ -1,4 +1,4 @@
-### starting from v2.5.0, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://github.com/fengyuanchen/cropperjs) offers.
+### starting from v2.5.0, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers.
 
 however if you use any of the image optimizers that runs on the uploaded files you will surely miss that option as it's not possible to apply to the editor result but gladly there is a way around that.
 
