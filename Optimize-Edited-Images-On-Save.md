@@ -19,3 +19,5 @@ and that's it💥 💪
 ## Notes
 
 - we dont apply the changes directly to the original image, instead you will always get a new one with the same name + a random one to keep it unique.
+
+- gif cropping sadly is not supported 😢 https://github.com/fengyuanchen/cropperjs/issues/45
