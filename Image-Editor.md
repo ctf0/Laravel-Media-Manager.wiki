@@ -7,6 +7,9 @@ if you use any of the image optimizers that runs on the uploaded files you will 
 for example using [spatie/laravel-image-optimizer](https://github.com/spatie/laravel-image-optimizer) we can run the optimization on the fly through an event like so
 
 ```php
+// doesnt work with cloud disk 
+// https://github.com/spatie/laravel-image-optimizer/issues/40#issuecomment-356862905
+
 Event::listen('MMFileCropped', function ($file_path) {
     app(\Spatie\ImageOptimizer\OptimizerChain::class)->optimize($file_path);
 });
