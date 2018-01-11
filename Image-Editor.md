@@ -23,7 +23,7 @@ so every time you save an image
 
 - we don't apply the changes directly to the original image, instead you will get a new file with the same name + a random one to keep it unique.
 
-- gif cropping is not supported https://github.com/fengyuanchen/cropperjs/issues/45 😢
+- gif editing is not supported https://github.com/fengyuanchen/cropperjs/issues/45 😢
 
 - i don't know how to apply the filters as in the [camanjs example](http://camanjs.com/examples/), so any help is appreciated.
 
