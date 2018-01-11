@@ -23,3 +23,5 @@ so every time you save an image
 - gif cropping is not supported https://github.com/fengyuanchen/cropperjs/issues/45 😢
 
 - i don't know how to apply the filters as in the [camanjs example](http://camanjs.com/examples/), so any help is appreciated.
+
+- for CamanJs npm package to work we will need to install a couple of dependencies & even including the downloaded file directly will give the same errors, so for now we have to stick to the cdn.
