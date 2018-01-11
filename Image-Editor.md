@@ -10,7 +10,7 @@ for example using [spatie/laravel-image-optimizer](https://github.com/spatie/lar
 // doesnt work with cloud disk 
 // https://github.com/spatie/laravel-image-optimizer/issues/40#issuecomment-356862905
 
-Event::listen('MMFileCropped', function ($file_path) {
+Event::listen('MMFileSaved', function ($file_path) {
     app(\Spatie\ImageOptimizer\OptimizerChain::class)->optimize($file_path);
 });
 ```
