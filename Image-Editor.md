@@ -27,6 +27,4 @@ so every time you save an image
 
 - i don't know how to apply the filters as in the [camanjs example](http://camanjs.com/examples/), so any help is appreciated.
 
-- for CamanJs npm package to work we will need to install a couple of dependencies & even including the downloaded file directly will give the same errors, so for now we have to stick to the cdn.
-
-- lastly, if anyone knows a better alternative for CamanJs which seems abandoned, PR is welcome or open a ticket with an implementation demo and i will add it. 
+- lastly, if anyone knows a better alternative for CamanJs which seems abandoned, PRs are welcome or open a ticket with an implementation demo and i will add it. 
