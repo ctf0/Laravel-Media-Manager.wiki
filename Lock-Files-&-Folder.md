@@ -8,7 +8,7 @@ A new option for locking file/folder was added which basically disable **move/re
 
 <br>
 
-> ### Notes
+## Notes
 
 - each time you lock/unlock an item, an ajax request is made to the server to update the locked items list "if you have better option am all ears 👂".
 
