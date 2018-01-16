@@ -28,3 +28,5 @@ so every time you save an image
 - i don't know how to apply the filters as in the [camanjs example](http://camanjs.com/examples/), so any help is appreciated.
 
 - lastly, if anyone knows a better alternative for CamanJs which seems abandoned, PRs are welcome or open a ticket with an implementation demo and i will add it. 
+
+- for cropper or caman to work with cloud based images, u need to configure `cross-origin` headers https://github.com/fengyuanchen/cropperjs#notes
