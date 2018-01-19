@@ -10,7 +10,7 @@ A new option for locking file/folder was added which basically disable **move/re
 
 ## Notes
 
-- locking a folder doesnt lock its content, which means you can still do any operation on any of its childs.
+- locking a folder doesnt lock its content, which means you can still do any operation on any of its childs.  
 however if you want to lock all of its content as well, then
   - navigate into the folder 
   - select all of its files 
