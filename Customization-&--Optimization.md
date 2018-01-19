@@ -60,4 +60,8 @@ this means that files loading could be 3x faster than without the cache, so even
 
 > text selection
 
-hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it go to the `v-touch` tag and add `:options="{cssProps: {userSelectString: true }}"` to it.
+hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it go to the 
+`<v-touch>` tag and add `:options="{cssProps: {userSelectString: true }}"` to it, ex
+```html
+<v-touch :options="{cssProps: {userSelectString: true }} 
+```
