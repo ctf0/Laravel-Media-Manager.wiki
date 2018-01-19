@@ -57,3 +57,7 @@ you may get a timeout because of `nginx/apache` execution time which max to **30
 > starting from `v2.4.0`, any call to the server will be cached
 
 this means that files loading could be 3x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.
+
+> text selection
+
+hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it go to the `v-touch` tag and add `:options="{cssProps: {userSelectString: true }}"` to it.
