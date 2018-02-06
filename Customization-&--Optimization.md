@@ -68,5 +68,5 @@ hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it 
 
 > image lazy loading
 
-in **v2.5.3** a new option was added `'load_image_on_click' => true,` to avoid making extra requests to load the images preview, 
+in **v2.5.3** a new option was added `'lazy_load_image_on_click' => true,` to avoid making extra requests to load the images preview, 
 instead the request will only be made when the file box is clicked, this is much better/faster for slow connections while also helping making quick edits to the files without waiting for all previews to load.
