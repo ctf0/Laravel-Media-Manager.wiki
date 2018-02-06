@@ -65,3 +65,7 @@ hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it 
 ```html
 <v-touch :options="{cssProps: {userSelectString: true }} 
 ```
+
+> image lazy loading
+
+in **v2.5.3** a new option was added to avoid making extra requests to load the images preview, instead the request will be made only when the file box is clicked, this is much better/faster for slow connections while also helping making quick management to the files without waiting for all previews to load.
