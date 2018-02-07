@@ -44,7 +44,7 @@ you can also download & add as many more as you want to your setup inside _**"pu
 
 > when changing the storage disk
 
-make sure to clear both `local storage & indexedDb` in the browser storage to avoid errors of previously visited folders which won't be available.
+make sure to clear both `local storage & IndexedDb` in the browser storage to avoid errors of previously visited folders which won't be available. **"long pressing the manager refresh button do that for you"**
 
 <br>
 
@@ -56,7 +56,7 @@ you may get a timeout because of `nginx/apache` execution time which max to **30
 
 > starting from `v2.4.0`, any call to the server will be cached
 
-this means that files loading could be 3x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.
+this means that files loading could be 5x-10x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.
 
 > text selection
 
