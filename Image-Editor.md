@@ -30,3 +30,7 @@ so every time you save an image
 - lastly, if anyone knows a better alternative for CamanJs which seems abandoned, PRs are welcome or open a ticket with an implementation demo and i will add it. 
 
 - for cropper or caman to work with cloud based images, u need to configure `cross-origin` headers https://github.com/fengyuanchen/cropperjs#notes
+
+## Extra
+
+- https://github.com/fengyuanchen/cropperjs/issues/19
