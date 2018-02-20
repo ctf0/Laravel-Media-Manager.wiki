@@ -1,5 +1,6 @@
 > ## Update<br>
 > to make things easier, a [mixin](https://vuejs.org/v2/guide/mixins.html#ad) was added so you can instantly get the modal up & ready inside any component.
+<br>
 
 > ## Update 2<br>
 > starting from `v2.5.7` you can now use the manager to select your gallery directory **"for example having an article with a slideshow"**
