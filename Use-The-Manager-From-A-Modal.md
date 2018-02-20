@@ -3,6 +3,30 @@
 
 > ## Update 2<br>
 > starting from `v2.5.7` you can now use the manager to select your gallery directory **"for example having an article with a slideshow"**
+>
+> - migration
+> ```php
+> $table->string('gallery')->nullable(); // or anything you want
+> ```
+>
+> - controller
+> ```php
+> $art     = Article::find($id);
+> $disk    = app('filesystem')->disk(config('mediaManager.storage_disk'));
+> $gallery = collect($disk->files($art->gallery))
+>            ->map(function ($item) use ($disk) {
+>                 return $disk->url($item);
+>            })->toArray();
+>
+> return view('articles.show', compact('art', 'gallery'));
+> ```
+>
+> - view
+> ```blade
+> @foreach ($gallery as $img)
+>     <img src="{{ $img }}">
+> @endforeach
+> ```
 <br>
 
 starting from v2 you will be able to use the manager from within a modal, this enables much more flexibility & transform the package into a true media manager for all of your website content. 
@@ -40,13 +64,14 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
         {{-- manager --}}
         @include('MediaManager::extras._modal')
 
+        {{-- form --}}
         <form action="..." method="...">
             {{-- for files --}}
             <img :src="selectedFile">
-            <input type="hidden" name="some-file" :value="selectedFile"/>
+            <input type="hidden" name="cover" :value="selectedFile"/>
 
             {{-- for folders --}}
-            <input type="hidden" name="some-dir" :value="selectedFolder"/>
+            <input type="hidden" name="gallery" :value="selectedFolder"/>
 
             ...
         </form>
@@ -73,6 +98,8 @@ also in case you have an old image **"for example when editing an article and yo
    ...
 </example-comp>
 ```
+<br>
+
 ---
 
 ### Because we are now using the manager as a partial instead of full page, it means you can limit any of the manager options through passing an array of options, ex.
