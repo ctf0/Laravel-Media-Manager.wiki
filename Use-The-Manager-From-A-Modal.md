@@ -7,33 +7,7 @@ starting from v2 you will be able to use the manager from within a modal, this e
 
 and here's a small example on how easy to get it to work.
 
-- create a vue component to wrap the manager
-> old way
-```vue
-<script>
-export default {
-    name: 'example-comp',
-    data() {
-        return {
-            showModal: false,
-            selectedFile: ''
-        }
-    },
-    mounted() {
-        EventHub.listen('file_selected', (path) => {
-            this.selectedFile = path
-        })
-    },
-    methods: {
-        toggleModal() {
-            this.showModal = !this.showModal
-        },
-    },
-    render () {}
-}
-</script>
-```
-> new way "using the new mixin"
+- create a vue component to wrap the manager ex.`ExampleComp.vue`
 ```vue
 <script>
 import MediaModal from './path/to/vendor/MediaManager/js/mixins/modal'
@@ -41,7 +15,7 @@ import MediaModal from './path/to/vendor/MediaManager/js/mixins/modal'
 export default {
     name: 'example-comp',
     mixins: [MediaModal],
-    render () {}
+    render() {}
 }
 </script>
 ```
@@ -84,16 +58,15 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 >  + 3rd: we are loading the full manager, which means that all of its "events, shortcuts, functionality" is accessible, so the experience remains the same whether you use the manager in stand-alone or modal.
 <br>
 
-also with the new `mixin` you have an extra `prop` in case you have an old image **"for example when editing an article and you want to show the old image"**, so you can pass it like
+also in case you have an old image **"for example when editing an article and you want to show the old image"**, you can pass it like
 ```vue
 <example-comp inline-template old="{{ $article->cover }}">
-   // ...
+   ...
 </example-comp>
 
-// or using the old input value
-// https://laravel.com/docs/5.5/requests#old-input
+// or using the old input value https://laravel.com/docs/5.5/requests#old-input
 <example-comp inline-template old="{{ old('cover') }}">
-   // ...
+   ...
 </example-comp>
 ```
 ---
@@ -110,5 +83,5 @@ also with the new `mixin` you have an extra `prop` in case you have an old image
 @endif
 ```
 
-- and now if the `$no_bulk` is available ? that condition will fire & if not, no changes will be made.
+- and now if the `$no_bulk` is available, that condition will fire & if not, no changes will be made.
 - also note that when passing arguments through the `_modal` partial, it will automatically be passed to `_manager` so the usage remains the same.
