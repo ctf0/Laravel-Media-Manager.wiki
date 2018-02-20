@@ -34,19 +34,21 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 ```blade
 <example-comp inline-template>
     <div>
-        {{-- preview --}}
-        <img :src="selectedFile">
-
         {{-- toggle modal --}}
         <button @click="toggleModal()">open media manager</button>
 
         {{-- manager --}}
         @include('MediaManager::extras._modal')
 
-        {{-- to use with a form --}}
         <form action="..." method="...">
-            <input type="hidden" name="some-name" :value="selectedFile"/>
-            // ...
+            {{-- for files --}}
+            <img :src="selectedFile">
+            <input type="hidden" name="some-file" :value="selectedFile"/>
+
+            {{-- for folders --}}
+            <input type="hidden" name="some-dir" :value="selectedFolder"/>
+
+            ...
         </form>
     </div
 </example-comp>
