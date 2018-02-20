@@ -43,7 +43,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 
         {{-- to use with a form --}}
         <form action="..." method="...">
-            <input type="hidden" :value="selectedFile"/>
+            <input type="hidden" name="some-name" :value="selectedFile"/>
             // ...
         </form>
     </div
