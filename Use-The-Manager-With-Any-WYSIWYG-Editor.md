@@ -1,12 +1,4 @@
 ### First check [How To Use The Manager From A Modal](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-From-A-Modal).
----
-
-
-- include the manager partial at the same page where you have your editor
-```blade
-@include('MediaManager::extras._editor')
-```
-<br>
 
 > - depends on your editor of choice, the implementation may vary, but here is what you need to do 
 >   + have a way to trigger the manager modal button `$('.__Inmodal-editor').click()`
