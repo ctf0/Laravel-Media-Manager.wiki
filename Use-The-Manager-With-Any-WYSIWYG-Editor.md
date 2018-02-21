@@ -42,7 +42,7 @@ and thats it 👍 👏 🏆
 <br>
 
 ## Note
-- for tinymce, the overlay has a very high & crazy `z-index` which would pretty much overlap anything, so if you want you can lower it to something sane by using
+- for tinymce, the overlay has a very high & crazy `z-index` which would pretty much overlap anything, so to get around that you can use
     ```js
     document.addEventListener('DOMSubtreeModified', () => {
         if ($('.modal-manager__Inmodal').length > 0) {
