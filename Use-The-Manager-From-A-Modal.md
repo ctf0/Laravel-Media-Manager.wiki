@@ -1,31 +1,3 @@
-> ## Update <br>
-> starting from `v2.5.7` you can now use the manager to select your gallery directory **"for example having an article with a slideshow"**
->
-> - migration
-> ```php
-> $table->string('gallery')->nullable(); // or anything you want
-> ```
->
-> - controller
-> ```php
-> $art     = Article::find($id);
-> $disk    = app('filesystem')->disk(config('mediaManager.storage_disk'));
-> $gallery = collect($disk->files($art->gallery))
->            ->map(function ($item) use ($disk) {
->                 return $disk->url($item);
->            })->toArray();
->
-> return view('articles.show', compact('art', 'gallery'));
-> ```
->
-> - view
-> ```blade
-> @foreach ($gallery as $img)
->     <img src="{{ $img }}">
-> @endforeach
-> ```
-<br>
-
 starting from v2 you will be able to use the manager from within a modal, this enables much more flexibility & transform the package into a true media manager for all of your website content. 
 
 and here's a small example on how easy to get it to work.
