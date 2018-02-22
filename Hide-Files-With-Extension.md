@@ -7,4 +7,4 @@ so same as **Folder Restriction**, you will pass a param with the extensions you
 @include('MediaManager::_manager', ['hideExt'=>['svg']])
 ```
 
-\\\ **Note** that the passed param have to be an `array` of items <u>not</u> a string.
+- the passed param have to be an `array` of items <u>not</u> a string.
