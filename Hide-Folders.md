@@ -18,4 +18,4 @@ and you want to hide both `others` & `users/testing`, so the param would be
 @include('MediaManager::_manager', ['hidePath'=>['others', 'users/testing']])
 ```
 
-\\\ **Note** that the passed param have to be an `array` of items <u>not</u> a string
+- the passed param have to be an `array` of items <u>not</u> a string
