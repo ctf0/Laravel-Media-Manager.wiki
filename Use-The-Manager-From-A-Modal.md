@@ -23,8 +23,7 @@ export default {
             cover: '',
             gallery: ''
         }
-    },
-    render() {}
+    }
 }
 </script>
 ```
