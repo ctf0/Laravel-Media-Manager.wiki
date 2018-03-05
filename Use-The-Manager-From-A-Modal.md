@@ -36,7 +36,6 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 <br>
 
 - in your view
-
 ```blade
 <example-comp inline-template>
     <div>
@@ -70,13 +69,19 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 ```
 <br>
 
-also in case you have an old value **"for example when editing an article and you want to show the old image"**, you can pass it like
+in case you have an old value **"for example when editing an article and you want to show the old image"**, you can pass it like
 ```vue
-<media-modal old="{{ $article->cover }}" ... ></media-modal>
+<media-modal old="{{ $article->cover }}" item="cover" etc..></media-modal>
 
 // or using the old input value
 // https://laravel.com/docs/5.5/requests#old-input
-<media-modal old="{{ old('cover') }}" ... ></media-modal>
+<media-modal old="{{ old('cover') }}" item="cover" etc..></media-modal>
+```
+
+at last **DON'T** forget to add the below to your main view file "<u>to avoid vuejs error of having scripts & styles inside the wrapping div</u>".
+```blade
+  @stack('styles')
+  @stack('scripts')
 ```
 <br>
 
