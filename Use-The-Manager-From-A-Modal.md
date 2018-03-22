@@ -71,15 +71,12 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 
 in case you have an old value **"for example when editing an article and you want to show the old image"**, you can pass it like
 ```vue
-<media-modal old="{{ $article->cover }}" item="cover" etc..></media-modal>
-
-// or using the old input value
-// https://laravel.com/docs/5.5/requests#old-input
-<media-modal old="{{ old('cover') }}" item="cover" etc..></media-modal>
+<media-modal old="{{ old('cover') ?? $article->cover }}" item="cover" etc..></media-modal>
 ```
 
-at last **DON'T** forget to add the below to your main view file "<u>to avoid vuejs error of having scripts & styles inside the wrapping div</u>". [docs](https://laravel.com/docs/5.5/blade#stacks)
+at last **DON'T** forget to add the below to your main view file "<u>to avoid vuejs error of having scripts & styles inside the wrapping div</u>".
 ```blade
+  // https://laravel.com/docs/5.5/blade#stacks
   @stack('styles')
   @stack('scripts')
 ```
