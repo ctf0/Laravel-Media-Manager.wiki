@@ -78,7 +78,7 @@ in case you have an old value **"for example when editing an article and you wan
 <media-modal old="{{ old('cover') }}" item="cover" etc..></media-modal>
 ```
 
-at last **DON'T** forget to add the below to your main view file "<u>to avoid vuejs error of having scripts & styles inside the wrapping div</u>".
+at last **DON'T** forget to add the below to your main view file "<u>to avoid vuejs error of having scripts & styles inside the wrapping div</u>". [docs](https://laravel.com/docs/5.5/blade#stacks)
 ```blade
   @stack('styles')
   @stack('scripts')
