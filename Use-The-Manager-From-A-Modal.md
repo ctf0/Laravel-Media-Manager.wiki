@@ -70,7 +70,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 <br>
 
 in case you have an old value **"for example when editing an article and you want to show the old image"**, you can pass it like
-```vue
+```blade
 <media-modal old="{{ old('cover') ?? $article->cover }}" item="cover" etc..></media-modal>
 ```
 
