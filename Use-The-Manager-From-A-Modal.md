@@ -18,10 +18,12 @@ export default {
 
     // the inputs we want to use the manager for
     // in our case they are the article 'cover' & 'gallery'
+    // for multi-selected files links "https://github.com/ctf0/Laravel-Media-Manager/issues/40#issuecomment-382416243"
     data() {
         return {
             cover: '',
-            gallery: ''
+            gallery: '',
+            links: ''
         }
     }
 }
@@ -43,6 +45,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
         <div v-if="inputName">@include('MediaManager::extras._modal')</div>
         <media-modal item="cover" :name="inputName"></media-modal>
         <media-modal item="gallery" :name="inputName" type="folder"></media-modal>
+        <media-modal item="links" :name="inputName" :multi="true"></media-modal>
 
         {{-- for editor --}}
         @include('MediaManager::extras._editor')
@@ -60,6 +63,15 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
             <section>
                 <input type="text" name="gallery" :value="gallery"/>
                 <button @click="toggleModalFor('gallery')">select gallery folder</button>
+            </section>
+
+            {{-- links --}}
+            <section>
+                <template v-for="item in links">
+                    <input type="text" name="links[]" :value="item"/>
+                </template>
+
+                <button @click="toggleModalFor('links')">select gallery links</button>
             </section>
 
             // ...
