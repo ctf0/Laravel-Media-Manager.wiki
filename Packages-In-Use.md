@@ -14,7 +14,7 @@
 | [axios](https://github.com/axios/axios)                        | HTTP client                                                  |
 | [dropzone](https://github.com/enyo/dropzone)                   | upload manager                                               |
 | [cropperjs](https://github.com/fengyuanchen/cropperjs)         | image editor                                                 |
-| [keycode](https://github.com/timoxley/keycode)                 | keycode utility *"for shortcuts"*                            |
-| [date-fns](https://github.com/date-fns/date-fns)               | date utility *"for the cache layer"*                         |
+| [keycode](https://github.com/timoxley/keycode)                 | keycode utility *"shortcuts"*                                |
+| [date-fns](https://github.com/date-fns/date-fns)               | date utility *"for cache layer"*                             |
 | babel-preset-es2015-node6                                      | webpack *"required by vue-touch"*                            |
 | babel-preset-stage-2                                           | webpack *"required by vue-touch"*                            |
