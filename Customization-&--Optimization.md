@@ -42,23 +42,25 @@ you can also download & add as many more as you want to your setup inside _**"pu
 
 <br>
 
-> when changing the storage disk
+> #### when changing the storage disk
 
-make sure to clear both `local storage & IndexedDb` in the browser storage to avoid errors of previously visited folders which won't be available. **"long pressing the manager refresh button do that for you"**
+make sure to clear both `local storage & IndexedDb` in the browser storage to avoid errors of previously visited folders which won't be available. **"long pressing the manager refresh button does that for you"**
 
 <br>
 
-> when using the manager with a cloud storage
+> #### when using the manager with a cloud storage
 
 you may get a timeout because of `nginx/apache` execution time which max to **30 seconds**, so to avoid that make sure to change the timeout value to something like `300` which is equal to 5 mins, or more if your connection is slow.
 
 <br>
 
-> starting from `v2.4.0`, any call to the server will be cached
+> #### starting from `v2.4.0`, any call to the server will be cached
 
 this means that files loading could be 5x-10x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.
 
-> text selection
+<br>
+
+> #### text selection
 
 hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it go to the 
 `<v-touch>` tag and add `:options="{cssProps: {userSelectString: true }}"` to it, ex
@@ -66,7 +68,9 @@ hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it 
 <v-touch :options="{cssProps: {userSelectString: true }} 
 ```
 
-> image lazy loading
+<br>
+
+> #### image lazy loading
 
 in **v2.5.3** a new option was added `'lazy_load_image_on_click' => true,` to avoid making extra requests to load the images preview, 
 instead the request will only be made when the file box is clicked, this is much better/faster for slow connections while also helping making quick edits to the files without waiting for all previews to load.
