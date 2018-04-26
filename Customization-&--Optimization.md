@@ -2,13 +2,13 @@
 
 > to change the sidebar location from "right > left" or vise versa
 
-add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L36)
+add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L38)
 
 <br>
 
 > to change the toolbar location from "top > bottom" or vise versa
 
-add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L36) 
+add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L38) 
 
 <br>
 <br>
@@ -17,7 +17,7 @@ add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf
 
 > if you don't care about the animation for **( loading files / ajax call failed / no files found / no search items found )**
 
-you can simply comment out this line [events](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L57) & remove [bodymovin](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L1127)
+you can simply comment out this line [events](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L53) & remove [bodymovin](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L1133)
 
 <br>
 
@@ -62,8 +62,7 @@ this means that files loading could be 5x-10x faster than without the cache, so 
 
 > #### text selection
 
-hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it go to the 
-`<v-touch>` tag and add `:options="{cssProps: {userSelectString: true }}"` to it, ex
+hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it, then go to the `<v-touch>` tag & change it to
 ```html
 <v-touch :options="{cssProps: {userSelectString: true }} 
 ```
@@ -72,5 +71,5 @@ hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it 
 
 > #### image lazy loading
 
-in `v2.5.3` a new option was added `'lazy_load_image_on_click' => true` to avoid making extra requests to load the images preview, instead the request will only be made when the file box is clicked,  
+in `v2.5.3` a new option was added [lazy_load_image_on_click](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/config/mediaManager.php#L66) to avoid making extra requests to load the images preview, instead the request will only be made when the file box is clicked,  
 this is much better/faster for slow connections while also helping making quick edits to the files without waiting for all previews to load.
