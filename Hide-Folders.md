@@ -1,6 +1,4 @@
-same as [Hide Files With Extension](https://github.com/ctf0/Laravel-Media-Manager/wiki/Hide-Files-With-Extension)
-
-so for example let's say you have this structure
+let's say you have this structure
 
 ```
 root "/"
