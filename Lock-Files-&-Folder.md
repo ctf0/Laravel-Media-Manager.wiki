@@ -2,11 +2,7 @@
 > ### SqLite Must Be Installed.
 >&nbsp;
 
-<br>
-
 A new option for locking file/folder was added which basically disable **move/rename/delete/edit** for that item, if the item was a `folder` you won't be able to move items into it as well **BUT** you still can move to its nested folders.
-
-<br>
 
 ## Notes
 
