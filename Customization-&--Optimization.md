@@ -42,26 +42,26 @@ you can also download & add as many more as you want to your setup inside _**"pu
 
 <br>
 
-> #### when changing the storage disk
+> when changing the storage disk
 
 make sure to clear both `local storage & IndexedDb` in the browser storage to avoid errors of previously visited folders which won't be available. **"long pressing the manager refresh button does that for you"**
 
 <br>
 
-> #### when using the manager with a cloud storage
+> when using the manager with a cloud storage
 
 you may get a timeout because of `nginx/apache` execution time which max to **30 seconds**, so to avoid that make sure to change the timeout value to something like `300` which is equal to 5 mins, or more if your connection is slow.
 
 <br>
 
 > #### starting from `v2.4.0`, any call to the server will be cached
-> ***and from `v3.0.0` cache will also be auto invalidated***
+> ***and from `v3.0.0` cache will be auto invalidated***
 
 this means that files loading could be 5x-10x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.  
 
 <br>
 
-> #### text selection
+> text selection
 
 hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it, then go to the `<v-touch>` tag & change it to
 ```html
