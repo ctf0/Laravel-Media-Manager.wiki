@@ -17,5 +17,3 @@
 | [camanjs](http://camanjs.com/)                                 | image editor *"effects"*                                     |
 | [keycode](https://github.com/timoxley/keycode)                 | keycode utility *"shortcuts"*                                |
 | [date-fns](https://github.com/date-fns/date-fns)               | date utility *"for cache layer"*                             |
-| babel-preset-es2015-node6                                      | webpack *"required by vue-touch"*                            |
-| babel-preset-stage-2                                           | webpack *"required by vue-touch"*                            |
