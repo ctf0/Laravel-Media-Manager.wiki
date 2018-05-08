@@ -6,7 +6,7 @@ add `__stack-files-reverse` class to the manager [wrapping div](https://github.c
 
 <br>
 
-> to change the toolbar location from "top > bottom" or vise versa
+> to change the breadcrumb bar location from "top > bottom" or vise versa
 
 add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L38) 
 
