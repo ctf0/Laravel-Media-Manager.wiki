@@ -9,7 +9,6 @@
 | [vue-clipboard2](https://github.com/Inndy/vue-clipboard2)      | copy to clipboard *"item link"*                              |
 | [vue-awesome](https://github.com/Justineo/vue-awesome)         | font-awesome icons *"svg icons on demand"*                   |
 | [vue-touch](https://github.com/vuejs/vue-touch/tree/next)      | touch support                                                |
-| [vue-scroll-stop](https://github.com/voxtobox/vue-scroll-stop) | stop scrolling main page when manager scroll reaches the end |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval)      | indexedDb *"cache layer"*                                    |
 | [axios](https://github.com/axios/axios)                        | HTTP client                                                  |
 | [dropzone](https://github.com/enyo/dropzone)                   | upload manager                                               |
