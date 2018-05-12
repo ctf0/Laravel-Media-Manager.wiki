@@ -11,3 +11,5 @@ however if you want to lock all of its content as well, then
   - navigate into the folder 
   - select all of its files 
   - lock all of them.
+
+- renaming/moveing a folder with locked items, will reset their status to unlocked.
