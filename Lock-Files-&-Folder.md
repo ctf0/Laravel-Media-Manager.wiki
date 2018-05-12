@@ -6,10 +6,5 @@ A new option for locking file/folder was added which basically disable **move/re
 
 ## Notes
 
-- locking a folder doesnt lock its content, which means you can still do any operation on any of its childs.  
-however if you want to lock all of its content as well, then
-  - navigate into the folder 
-  - select all of its files 
-  - lock all of them.
-
+- locking a folder doesnt lock its content, which means you can still do any operation on any of its childs.
 - renaming/moveing a folder with locked items, will reset their status to unlocked.
