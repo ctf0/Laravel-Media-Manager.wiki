@@ -54,13 +54,6 @@ you may get a timeout because of `nginx/apache` execution time which max to **30
 
 <br>
 
-> #### starting from `v2.4.0`, any call to the server will be cached
-> ***from `v3.0.0` cache will be auto invalidated which also work as a garbage collector for the db***
-
-this means that files loading could be 5x-10x faster than without the cache, so even for those with slow connection you still get a frustration-free experience 💪💥🚀.  
-
-<br>
-
 > text selection
 
 hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it, then go to the `<v-touch>` tag & change it to
