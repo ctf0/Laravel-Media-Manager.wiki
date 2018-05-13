@@ -50,7 +50,8 @@ make sure to clear both `local storage & IndexedDb` in the browser storage to av
 
 > when using the manager with a cloud storage
 
-you may get a timeout because of `nginx/apache` execution time which max to **30 seconds**, so to avoid that make sure to change the timeout value to something like `300` which is equal to 5 mins, or more if your connection is slow.
+first we dont use the laravel default methods to collect the data and here is [why](https://github.com/ctf0/Laravel-Media-Manager/issues/28) instead the manager does its best to minimize the request time as much as possible,  
+however sometimes the request could take long which might lead to a timeout because of `nginx/apache` execution time **"defaults to 30 seconds max"**, so to avoid that make sure to change the timeout value to something like `300` or more if your connection is slow.
 
 <br>
 
