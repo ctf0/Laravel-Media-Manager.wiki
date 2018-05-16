@@ -6,5 +6,4 @@ A new option for locking file/folder was added which basically disable **move/re
 
 ## Notes
 
-- locking a folder doesnt lock its content, which means you can still do any operation on any of its childs.
-- renaming/moveing a folder with locked items, will reset their status to unlocked.
+- locking a folder doesnt lock its content, which means you can still do any operation on any of its childrens.
