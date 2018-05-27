@@ -16,5 +16,5 @@
 | [camanjs](http://camanjs.com/)                                             | image editor *"effects"*                   |
 | [keycode](https://github.com/timoxley/keycode)                             | keycode utility *"shortcuts"*              |
 | [date-fns](https://github.com/date-fns/date-fns)                           | date utility *"for cache layer"*           |
-| [bodymovin](https://github.com/airbnb/lottie-web)                          | loading animation                          |
+| [bodymovin/lottie](https://github.com/airbnb/lottie-web)                   | loading animation                          |
 | [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed) | Async file preview *"for image cache"*     |
