@@ -30,3 +30,13 @@ class MyAwesomeController extends MediaController
     }
 }
 ```
+&nbsp;
+
+> from `v3.0.4` u have a new method to allow / disallow uploading the file
+
+```php
+protected function allowUpload($file = null)
+{
+    return true;
+}
+```
