@@ -20,6 +20,16 @@ use ctf0\MediaManager\Controllers\MediaController;
 
 class MyAwesomeController extends MediaController
 {
+    
+    /**
+     * save file to disk.
+     *
+     * @param [type] $item        [description]
+     * @param [type] $upload_path [description]
+     * @param [type] $file_name   [description]
+     *
+     * @return file path
+     */
     protected function storeFile($item, $upload_path, $file_name)
     {
         // do you stuff
@@ -32,9 +42,16 @@ class MyAwesomeController extends MediaController
 ```
 &nbsp;
 
-> from `v3.0.4` u have a new method to allow / disallow uploading the file
+> from `v3.0.4` we also have a new method to allow / disallow uploading the file
 
 ```php
+/**
+ * allow/disallow user upload.
+ *
+ * @param [type] $file [raw uploaded file]
+ *
+ * @return boolean
+ */
 protected function allowUpload($file = null)
 {
     return true;
