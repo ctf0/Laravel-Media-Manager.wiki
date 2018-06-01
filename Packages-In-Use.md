@@ -4,7 +4,6 @@
 | [vue-ls](https://github.com/RobinCK/vue-ls)                                | local storage *"history layer"*            |
 | [vue-tippy](https://github.com/KABBOUCHI/vue-tippy)                        | tooltips                                   |
 | [vue2-filters](https://github.com/freearhey/vue2-filters)                  | filter by                                  |
-| [vue-bounty](https://github.com/ctf0/vue-bounty)                           | number animation                           |
 | [vue-notif](https://github.com/ctf0/vue-notif)                             | notifications card                         |
 | [vue-clipboard2](https://github.com/Inndy/vue-clipboard2)                  | copy to clipboard *"item link"*            |
 | [vue-awesome](https://github.com/Justineo/vue-awesome)                     | font-awesome icons *"svg icons on demand"* |
