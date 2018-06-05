@@ -21,7 +21,8 @@ and you want to allow access to only `pdfs`, so the params would be
 ]])
 ```
 
-all the params are optional, so you can use only what u need.
+- all the params are optional, so you can use only what u need.
+- the `uploadTypes` param have to be an `array` of items <u>not</u> a string.
 
 <br>
 
