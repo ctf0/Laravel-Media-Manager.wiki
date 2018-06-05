@@ -23,17 +23,62 @@ and you want to allow access to only `pdfs`, so the params would be
 
 all the params are optional, so you can use only what u need.
 
+<br>
+
+## User Example
+> - in user model
+> ```php
+> // ...
+>
+> class User extends Authenticatable
+> {
+>     // ...
+>
+>     public static function boot()
+>     {
+>         parent::boot();
+>
+>         $disk = app('filesystem')->disk(config('mediaManager.storage_disk'));
+>
+>         static::created(function ($model) use ($disk) {
+>             $disk->makeDirectory('users/' . $model->id);
+>         });
+>
+>         static::deleted(function ($model) use ($disk) {
+>             $disk->deleteDirectory('users/' . $model->id);
+>         });
+>     }
+> }
+> ```
+>
+> - in user profile edit page [Use The Manager From A Modal](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-From-A-Modal)
+> ```blade
+> <div v-if="inputName">
+>     @include('MediaManager::extras._modal', ['restrict' => [
+>         'path'        => "users/$user->id", 
+>         'uploadTypes' => ['image/*'], 
+>         'uploadsize'  => 2
+>     ]])
+> </div>
+> ```
+
+<br>
+
 ## Notes
 
-when the `path param` is used, some changes to the editor are made
+#### when the `path param` is used
+> - disable
+>     + new-folder btn
+>     + move/copy btn
+>     + breadcrumb/path bar
+>     + folders
+>     + navigation
 
-- hide 
-    + new-folder btn
-    + move/copy btn
-    + breadcrumb/path bar
-    + folders
+#### when `uploadTypes or uploadsize` is used
+> - disable
+>     + upload from url
 
-- navigation is disabled
+<br>
 
 > ## Ps:
 make sure to refresh the cache when u switch this mode on or off
