@@ -7,10 +7,14 @@ etc..**
 
 so to achieve that a new config key is added
 ```php
+// before
 'controller' => '\ctf0\MediaManager\Controllers\MediaController',
+
+// after
+'controller' => 'MyAwesomeController',
 ```
 
-which you can use to switch the package controller to a custom one of your own, however for the most part you'll mostly be interested in the uploading process, so for that you'll need to edit the `storeFile()` method ex.
+which you can use to switch the package controller to a custom one of your own, ex.
 ```php
 <?php
 
@@ -20,23 +24,18 @@ use ctf0\MediaManager\Controllers\MediaController;
 
 class MyAwesomeController extends MediaController
 {
-    
     /**
      * save file to disk.
      *
-     * @param [type] $item        
-     * @param [type] $upload_path
-     * @param [type] $file_name
+     * @param (Symfony\Component\HttpFoundation\File\UploadedFile) $file
+     * @param (string)                                             $upload_path [description]
+     * @param (string)                                             $file_name   [description]
      *
      * @return file path
      */
-    protected function storeFile($item, $upload_path, $file_name)
+    protected function storeFile(UploadedFile $file, $upload_path, $file_name)
     {
-        // do you stuff
-        // ...
-        
-        // save the file
-        return $item->storeAs($upload_path, $file_name, $this->fileSystem);
+        return $file->storeAs($upload_path, $file_name, $this->fileSystem);
     }
 }
 ```
@@ -44,14 +43,14 @@ class MyAwesomeController extends MediaController
 <br>
 
 > ### `v3.0.4` 
-> we also have a new method to allow / disallow uploading the file
+> we also have a new method to allow / disallow uploading the file  
 > this method controls all upload types `file upload, url upload, image editing upload`
 
 ```php
 /**
  * allow/disallow user upload.
  *
- * @param [type] $file [raw uploaded file]
+ * @param (Symfony\Component\HttpFoundation\File\UploadedFile || null) $file
  *
  * @return boolean
  */
@@ -67,16 +66,16 @@ protected function allowUpload($file = null)
 <br>
 <br>
 
-> ### `v3.0.5` 
+> ### `v3.0.5`  
 > auto optimize the uploaded file same as the middleware but with more control
 
 ```php
 /**
  * do something to file b4 its saved to the server.
  *
-* @param Symfony\Component\HttpFoundation\File\UploadedFile $file
+* @param (Symfony\Component\HttpFoundation\File\UploadedFile) $file
  *
- * @return Symfony\Component\HttpFoundation\File\UploadedFile $file
+ * @return $file
  */
 protected function optimizeUpload(UploadedFile $file)
 {
