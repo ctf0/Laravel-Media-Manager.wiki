@@ -40,9 +40,11 @@ class MyAwesomeController extends MediaController
     }
 }
 ```
-&nbsp;
+<br>
+<br>
 
-> from `v3.0.4` we also have a new method to allow / disallow uploading the file
+> ### `v3.0.4` 
+> we also have a new method to allow / disallow uploading the file
 
 ```php
 /**
@@ -57,3 +59,10 @@ protected function allowUpload($file = null)
     return true;
 }
 ```
+
+### PS >
+- if u use any [image optimize middleware](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), its better to either
+  + use it under some condition
+  + or use it after u check the upload allowance 
+
+as now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any.
