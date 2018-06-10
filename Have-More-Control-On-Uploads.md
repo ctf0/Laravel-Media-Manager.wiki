@@ -24,9 +24,9 @@ class MyAwesomeController extends MediaController
     /**
      * save file to disk.
      *
-     * @param [type] $item        [description]
-     * @param [type] $upload_path [description]
-     * @param [type] $file_name   [description]
+     * @param [type] $item        
+     * @param [type] $upload_path
+     * @param [type] $file_name
      *
      * @return file path
      */
@@ -45,6 +45,7 @@ class MyAwesomeController extends MediaController
 
 > ### `v3.0.4` 
 > we also have a new method to allow / disallow uploading the file
+> this method controls all upload types `file upload, url upload, image editing upload`
 
 ```php
 /**
@@ -61,8 +62,26 @@ protected function allowUpload($file = null)
 ```
 
 ### PS >
-- if u use any [image optimize middleware](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), its better to either
-  + use it under some condition
-  + or use it after u check the upload allowance 
+- if u use any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor a new method is added so you can do exactly the same but after you checked for the allowance.
 
-as now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any.
+<br>
+<br>
+
+> ### `v3.0.5` 
+> you can auto optimize the uploaded file same as the middleware but with more control
+
+```php
+/**
+ * do something to file b4 its saved to the server.
+ *
+* @param Symfony\Component\HttpFoundation\File\UploadedFile $file
+ *
+ * @return Symfony\Component\HttpFoundation\File\UploadedFile $file
+ */
+protected function optimizeUpload(UploadedFile $file)
+{
+    app(\Spatie\ImageOptimizer\OptimizerChain::class)->optimize($file->getPathname());
+
+    return $file;
+}
+```
