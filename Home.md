@@ -1,4 +1,7 @@
-Welcome to the Laravel-Media-Manager wiki!
+> ### when integrating the manager with your own layout, 
+> make sure that your view file mimics all the necessary `html, blade` logic in the [manager index file](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/media.blade.php) 
+
+---
 
 - [Caching Strategies](https://github.com/ctf0/Laravel-Media-Manager/wiki/Caching-Strategies)
 - [Customization & Optimization](https://github.com/ctf0/Laravel-Media-Manager/wiki/Customization-&--Optimization)
