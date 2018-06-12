@@ -19,3 +19,4 @@
 | [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | Async file preview *"for image cache"*     |
 | [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo) | WebSockets                                 |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                  |
+| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | display audio files cover                  |
