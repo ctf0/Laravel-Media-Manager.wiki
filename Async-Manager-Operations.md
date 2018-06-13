@@ -1,6 +1,6 @@
-to make the manager as much reliable as possible, we need a way to update the manager files list when even an operation is made "upload, delete, rename, etc..".
+to make the manager as much reliable as possible, we need a way to update the manager files list when any operation is made "upload, delete, rename, etc..".
 
-so up until now every user was on his own, until the cache is cleared or try to do any operation on an item that isnt really there just to get hit with an error.
+so up until now every user was on his own, until the cache is cleared or he tries to do any something on an item that isnt really there & just get hit with an error.
 
 so to fix all that we now use the websockets through [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo), which is optional but if you want to get the best experiance possible, then make sure to follow the docs and install it.
 
