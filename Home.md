@@ -1,5 +1,7 @@
 > ### when integrating the manager with your own layout, 
-> make sure that your view file mimics all the necessary `html, blade` logic in the [manager index file](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/media.blade.php) 
+> - make sure that your parent view file mimics all the necessary `html, blade` logic in the [manager index file](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/media.blade.php) 
+> 
+> - remove any packages registration that you may already have in your app from [manager.js](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js) to avoid duplications and keep your files as small as possible.
 
 ---
 
