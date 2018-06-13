@@ -17,3 +17,4 @@
 - [Packages In Use](https://github.com/ctf0/Laravel-Media-Manager/wiki/Packages-In-Use)
 - [Use The Manager From A Modal](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-From-A-Modal)
 - [Use The Manager With Any WYSIWYG Editor](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-With-Any-WYSIWYG-Editor)
+- [Async Update The Manager](https://github.com/ctf0/Laravel-Media-Manager/wiki/Async-Update-The-Manager)
