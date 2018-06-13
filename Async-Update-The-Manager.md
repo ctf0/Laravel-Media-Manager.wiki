@@ -6,5 +6,5 @@ so to fix all of that we now use `websockets` through [laravel-echo](https://lar
 
 ## Notes
 
-- the manager broadcast using [->toOthers()](https://laravel.com/docs/5.6/broadcasting#only-to-others)`->toOthers()` to make sure the user dont get a double modification when he do any operation,  
+- the manager broadcast using [->toOthers()](https://laravel.com/docs/5.6/broadcasting#only-to-others) to make sure the user don't get a double modification when he do any operation,  
 so in-order for that to work make sure that you register `echo` after `axios`, otherwise the laravel [defaults](https://github.com/laravel/echo/blob/8fc1968ef9a4f2fab5bb7110c963e5fc75f84ede/src/echo.ts#L69-L77) wont work.
