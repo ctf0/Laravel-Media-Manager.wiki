@@ -1,5 +1,5 @@
 > ## Update<br>
-> from `v3.0.5` zip download will have persisted folder hierarchy 
+> from `v3.1.0` zip download will have persisted folder hierarchy 
 
 currently we have only one way to download files, but when you try to download a multiple items, your machine/device downloads folder quickly becomes a mess.
 
