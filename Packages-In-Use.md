@@ -20,3 +20,4 @@
 | [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo) | WebSockets                                 |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                  |
 | [jsmediatags](https://github.com/aadsm/jsmediatags)                               | display audio files cover                  |
+| [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | download files from js                     |
