@@ -66,7 +66,7 @@ protected function allowUpload($file = null)
 <br>
 <br>
 
-> ### `v3.0.5`  
+> ### `v3.1.0`  
 > auto optimize the uploaded file same as the middleware but with more control
 
 ```php
