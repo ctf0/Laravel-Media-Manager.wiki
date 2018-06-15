@@ -5,10 +5,10 @@
 
 ---
 
-- [Async Update The Manager](https://github.com/ctf0/Laravel-Media-Manager/wiki/Async-Update-The-Manager)
+- [Async Update The Manager](https://github.com/ctf0/Laravel-Media-Manager/wiki/Async-Update-The-Manager) **"WS"**
 - [Caching Strategies](https://github.com/ctf0/Laravel-Media-Manager/wiki/Caching-Strategies)
 - [Customization & Optimization](https://github.com/ctf0/Laravel-Media-Manager/wiki/Customization-&--Optimization)
-- [Download Files as a ZipFile](https://github.com/ctf0/Laravel-Media-Manager/wiki/Download-Files-as-a-ZipFile)
+- [Download Files as a ZipFile](https://github.com/ctf0/Laravel-Media-Manager/wiki/Download-Files-as-a-ZipFile) **"WS"**
 - [Have More Control On Uploads](https://github.com/ctf0/Laravel-Media-Manager/wiki/Have-More-Control-On-Uploads)
 - [Hide Files With Extension](https://github.com/ctf0/Laravel-Media-Manager/wiki/Hide-Files-With-Extension)
 - [Hide Folders](https://github.com/ctf0/Laravel-Media-Manager/wiki/Hide-Folders)
