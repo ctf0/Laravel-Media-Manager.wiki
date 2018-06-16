@@ -6,10 +6,12 @@ so to fix all of that we now use `websockets` through [laravel-echo](https://lar
 
 > the operations covered are
 - new folder
-- upload
+- upload/link upload/image edit
 - rename
 - delete
 - move/copy
+- lock/unlock
+- change visibility 
 
 
 ## Notes
