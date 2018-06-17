@@ -28,8 +28,8 @@ class MyAwesomeController extends MediaController
      * save file to disk.
      *
      * @param (Symfony\Component\HttpFoundation\File\UploadedFile) $file
-     * @param (string)                                             $upload_path [description]
-     * @param (string)                                             $file_name   [description]
+     * @param (string)                                             $upload_path
+     * @param (string)                                             $file_name
      *
      * @return file path
      */
