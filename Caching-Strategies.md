@@ -1,5 +1,5 @@
 ## Locale Storage "history layer"
-- used to keep tack of current directory, selected file, locked items list.
+- keep tack of current directory, selected file, locked items list.
 
 <br>
 
@@ -11,7 +11,7 @@
 
 [Which Caching Mechanism To Include Poll](https://github.com/ctf0/Laravel-Media-Manager/issues/29)
 
-- used to cache ajax requests to get the manager content "files & directories".
+- cache ajax requests to get the manager content "files & directories".
 
 <br>
 
@@ -19,4 +19,4 @@
 > in `v2.5.3` a new option was added [lazy_load_image_on_click](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/config/mediaManager.php#L66) to avoid making extra requests to load the images preview, instead the request will only be made when the file box is clicked,  
 this is much better/faster for slow connections while also helping making quick edits to the files without waiting for all previews to load.
 
-- used for images offline caching & only available when `lazy_load_image_on_click` is on, this is more of an enhancement to show what the browser has downloaded b4 and avoid unnecessary requests. 
+- image offline caching & only available when `lazy_load_image_on_click` is on, this is more of an enhancement to show what the browser has downloaded b4 and avoid unnecessary requests. 
