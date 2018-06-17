@@ -2,13 +2,13 @@
 
 > to change the sidebar location from "right > left" or vise versa
 
-add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L39)
+add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L40)
 
 <br>
 
 > to change the breadcrumb bar location from "top > bottom" or vise versa
 
-add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L39) 
+add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L40) 
 
 <br>
 <br>
@@ -57,7 +57,7 @@ however sometimes the request could take long which might lead to a timeout beca
 
 > text selection
 
-hammerjs disable this https://hammerjs.github.io/tips/ but if you still need it, then go to the `<v-touch>` tag & change it to
+[hammerjs disable it by default](https://hammerjs.github.io/tips/) but if you still need it, then go to the `<v-touch>` tag & change it to
 ```html
 <v-touch :options="{cssProps: {userSelectString: true }} 
 ```
