@@ -14,7 +14,7 @@
 - [Hide Folders](https://github.com/ctf0/Laravel-Media-Manager/wiki/Hide-Folders)
 - [Image Editor](https://github.com/ctf0/Laravel-Media-Manager/wiki/Image-Editor)
 - [Lock Files & Folder](https://github.com/ctf0/Laravel-Media-Manager/wiki/Lock-Files-&-Folder)
-- [Packages In Use](https://github.com/ctf0/Laravel-Media-Manager/wiki/Packages-In-Use)
+- [Packages In Use](https://github.com/ctf0/Laravel-Media-Manager/wiki/Packages-In-Use) **"JS"**
 - [Restrict Access To Path](https://github.com/ctf0/Laravel-Media-Manager/wiki/Restrict-Access-To-Path)
 - [Use The Manager From A Modal](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-From-A-Modal)
 - [Use The Manager With Any WYSIWYG Editor](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-With-Any-WYSIWYG-Editor)
