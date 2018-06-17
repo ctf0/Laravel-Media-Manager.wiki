@@ -1,23 +1,23 @@
-|                                      library                                      |                description                 |
-|-----------------------------------------------------------------------------------|--------------------------------------------|
-| [vue](https://github.com/vuejs/vue)                                               | Main                                       |
-| [vue-ls](https://github.com/RobinCK/vue-ls)                                       | local storage *"history layer"*            |
-| [vue-tippy](https://github.com/KABBOUCHI/vue-tippy)                               | tooltips                                   |
-| [vue2-filters](https://github.com/freearhey/vue2-filters)                         | filter by                                  |
-| [vue-notif](https://github.com/ctf0/vue-notif)                                    | notifications card                         |
-| [vue-clipboard2](https://github.com/Inndy/vue-clipboard2)                         | copy to clipboard *"item link"*            |
-| [vue-awesome](https://github.com/Justineo/vue-awesome)                            | font-awesome icons *"svg icons on demand"* |
-| [vue-touch](https://github.com/vuejs/vue-touch/tree/next)                         | touch support                              |
-| [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | indexedDb *"cache layer"*                  |
-| [axios](https://github.com/axios/axios)                                           | HTTP client                                |
-| [dropzone](https://github.com/enyo/dropzone)                                      | upload manager                             |
-| [cropperjs](https://github.com/fengyuanchen/cropperjs)                            | image editor                               |
-| [camanjs](http://camanjs.com/)                                                    | image editor *"effects"*                   |
-| [keycode](https://github.com/timoxley/keycode)                                    | keycode utility *"shortcuts"*              |
-| [date-fns](https://github.com/date-fns/date-fns)                                  | date utility *"for cache layer"*           |
-| [bodymovin/lottie](https://github.com/airbnb/lottie-web)                          | loading animation                          |
-| [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | Async file preview *"for image cache"*     |
-| [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo) | WebSockets                                 |
-| [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                  |
-| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | display audio files cover                  |
-| [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | download files from js                     |
+|                                      library                                      |                   description                    |
+|-----------------------------------------------------------------------------------|--------------------------------------------------|
+| [vue](https://github.com/vuejs/vue)                                               | Main                                             |
+| [vue-ls](https://github.com/RobinCK/vue-ls)                                       | local storage *"history layer"*                  |
+| [vue-tippy](https://github.com/KABBOUCHI/vue-tippy)                               | tooltips                                         |
+| [vue2-filters](https://github.com/freearhey/vue2-filters)                         | filter by                                        |
+| [vue-notif](https://github.com/ctf0/vue-notif)                                    | notifications card                               |
+| [vue-clipboard2](https://github.com/Inndy/vue-clipboard2)                         | copy to clipboard *"item link"*                  |
+| [vue-awesome](https://github.com/Justineo/vue-awesome)                            | font-awesome icons *"svg icons on demand"*       |
+| [vue-touch](https://github.com/vuejs/vue-touch/tree/next)                         | touch support                                    |
+| [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | indexedDb *"cache layer"*                        |
+| [axios](https://github.com/axios/axios)                                           | HTTP client                                      |
+| [dropzone](https://github.com/enyo/dropzone)                                      | upload manager                                   |
+| [cropperjs](https://github.com/fengyuanchen/cropperjs)                            | image editor                                     |
+| [camanjs](http://camanjs.com/)                                                    | image editor *"effects"*                         |
+| [keycode](https://github.com/timoxley/keycode)                                    | handle *"shortcuts"*                             |
+| [date-fns](https://github.com/date-fns/date-fns)                                  | date utility *"cache layer"*                     |
+| [bodymovin/lottie](https://github.com/airbnb/lottie-web)                          | loading animation                                |
+| [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | Async file preview *"image cache / audio cover"* |
+| [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo) | WebSockets                                       |
+| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | get audio files cover                            |
+| [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | download files from js                           |
+| [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                        |
