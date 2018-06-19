@@ -74,6 +74,7 @@ and you want to allow access to only `pdfs`, so the params would be
 >     + breadcrumb/path bar
 >     + folders
 >     + navigation
+>     + global search
 
 #### when `uploadTypes or uploadsize` is used
 > - disable
