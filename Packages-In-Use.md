@@ -21,3 +21,4 @@
 | [jsmediatags](https://github.com/aadsm/jsmediatags)                               | get audio files cover                            |
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | download files from js                           |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                        |
+| [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search                                     |
