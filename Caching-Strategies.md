@@ -1,5 +1,5 @@
 ## Locale Storage "history layer"
-- keep tack of current directory, selected file, locked items list.
+- keep track of current directory, selected file, locked items list.
 
 <br>
 
