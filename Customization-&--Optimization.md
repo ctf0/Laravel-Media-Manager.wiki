@@ -2,13 +2,13 @@
 
 > to change the sidebar location from "right > left" or vise versa
 
-add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L40)
+add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L43)
 
 <br>
 
 > to change the breadcrumb bar location from "top > bottom" or vise versa
 
-add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L40) 
+add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L43) 
 
 <br>
 <br>
@@ -17,20 +17,7 @@ add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf
 
 > if you don't care about the animation for **( loading files / ajax call failed / no files found / no search items found )**
 
-you can simply comment out this line [events](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L53)
-
-<br>
-
-> if you don't care about the numbers animation
-
-inside [_manager.blade.php](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php), remove any element with `bounty` tag and use the inner value directly, ex.
-```vue
-// before
-<bounty :value="allItemsCount" />
-
-// after
-@{{ allItemsCount }}
-```
+you can simply comment out this line [events](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L59)
 
 <br>
 
