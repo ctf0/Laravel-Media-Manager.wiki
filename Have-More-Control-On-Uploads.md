@@ -60,8 +60,7 @@ protected function allowUpload($file = null)
 }
 ```
 
-### PS >
-- if u use any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor a new method is added so you can do exactly the same but after you checked for the allowance.
+- if u use any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor a new method **optimizeUpload()** is added so you can do exactly the same but after you checked for the allowance.
 
 <br>
 <br>
