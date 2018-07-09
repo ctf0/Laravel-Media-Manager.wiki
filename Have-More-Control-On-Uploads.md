@@ -24,19 +24,7 @@ use ctf0\MediaManager\Controllers\MediaController;
 
 class MyAwesomeController extends MediaController
 {
-    /**
-     * save file to disk.
-     *
-     * @param (Symfony\Component\HttpFoundation\File\UploadedFile) $file
-     * @param (string)                                             $upload_path
-     * @param (string)                                             $file_name
-     *
-     * @return file path
-     */
-    protected function storeFile(UploadedFile $file, $upload_path, $file_name)
-    {
-        return $file->storeAs($upload_path, $file_name, $this->fileSystem);
-    }
+    // ...
 }
 ```
 <br>
@@ -60,7 +48,7 @@ protected function allowUpload($file = null)
 }
 ```
 
-- if u use any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor a new method **optimizeUpload()** is added so you can do exactly the same but after you checked for the allowance.
+- note if you use any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), now the user will stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor a new method **optimizeUpload()** is added so you can do exactly the same but after you've checked for the allowance.
 
 <br>
 <br>
