@@ -25,7 +25,7 @@ you can simply comment out this line [events](https://github.com/ctf0/Laravel-Me
 
 other images are moved to [patterns branch](https://github.com/ctf0/Laravel-Media-Manager/tree/patterns).
 
-you can also download & add as many more as you want to your setup inside _**"public/assets/vendor/MediaManager/patterns"**_ and the manager will pick them up.
+you can also download & add as many more as you want to your setup inside _**"resources/assets/vendor/MediaManager/dist/patterns"**_ and the manager will pick them up.
 
 <br>
 
