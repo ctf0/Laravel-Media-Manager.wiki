@@ -21,4 +21,4 @@ this is much better/faster for slow connections while also helping making quick 
 
 - only used when `lazy_load_image_on_click` is on, this is more of an enhancement to show what the browser has downloaded b4 and avoid unnecessary requests. 
 
-- also used for audio covers to avoid extra call on sub-calls
+- also used for audio covers to avoid extra call on sub-clicks
