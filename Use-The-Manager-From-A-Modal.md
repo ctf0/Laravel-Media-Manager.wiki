@@ -38,7 +38,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 <br>
 
 - in your view
-```blade
+```vue
 <example-comp inline-template>
     <div>
         {{-- manager --}}
