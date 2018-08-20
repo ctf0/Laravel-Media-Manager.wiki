@@ -2,13 +2,13 @@
 
 > to change the sidebar location from "right > left" or vise versa
 
-add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L43)
+add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L44)
 
 <br>
 
 > to change the breadcrumb bar location from "top > bottom" or vise versa
 
-add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L43) 
+add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L44) 
 
 <br>
 <br>
@@ -17,7 +17,7 @@ add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf
 
 > if you don't care about the animation for **( loading files / ajax call failed / no files found / no search items found )**
 
-you can simply comment out this line [events](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L59)
+you can simply comment out this [line](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L59)
 
 <br>
 
@@ -44,7 +44,7 @@ however sometimes the request could take long which might lead to a timeout beca
 
 > text selection
 
-[hammerjs disable it by default](https://hammerjs.github.io/tips/) but if you still need it, then go to the `<v-touch>` tag & change it to
+[hammerjs disable it by default](https://hammerjs.github.io/tips/) but if you still need it, then [find the part](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php) you need to change with `<v-touch>` tag & update it to
 ```html
 <v-touch :options="{cssProps: {userSelectString: true }} 
 ```
