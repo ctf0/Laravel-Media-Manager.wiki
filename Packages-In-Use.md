@@ -18,7 +18,8 @@
 | [bodymovin/lottie](https://github.com/airbnb/lottie-web)                          | loading animation                                |
 | [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | Async file preview *"image cache / audio cover"* |
 | [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo) | WebSockets                                       |
-| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | get audio files cover                            |
-| [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | download files from js                           |
+| [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | programmatic file download                       |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                        |
 | [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search *"global search"*                   |
+| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | get audio files cover *"media"*                  |
+| [plyr](https://github.com/sampotts/plyr)                                          | a better media player *"media"*                  |
