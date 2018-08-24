@@ -13,6 +13,8 @@
 
 - cache ajax requests to get the manager content "files & directories".
 
+- also used for audio info to avoid extra call on sub-clicks
+
 <br>
 
 ## Cache Api "image offline caching" 
@@ -20,5 +22,3 @@
 this is much better/faster for slow connections while also helping making quick edits to the files without waiting for all previews to load.
 
 - only used when `lazy_load_image_on_click` is on, this is more of an enhancement to show what the browser has downloaded b4 and avoid unnecessary requests. 
-
-- also used for audio covers to avoid extra call on sub-clicks
