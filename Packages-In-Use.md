@@ -21,5 +21,5 @@
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | programmatic file download                       |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth animation                        |
 | [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search *"global search"*                   |
-| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | get audio files cover *"media"*                  |
+| [jsmediatags](https://github.com/aadsm/jsmediatags)                               | get audio files data *"media"*                  |
 | [plyr](https://github.com/sampotts/plyr)                                          | a better media player *"media"*                  |
