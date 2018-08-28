@@ -45,6 +45,8 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
     <div>
         {{-- manager --}}
         <div v-if="inputName">@include('MediaManager::extras._modal')</div>
+
+        {{-- items selector --}}
         <media-modal item="cover" :name="inputName"></media-modal>
         <media-modal item="gallery" :name="inputName" type="folder"></media-modal>
         <media-modal item="links" :name="inputName" :multi="true"></media-modal>
