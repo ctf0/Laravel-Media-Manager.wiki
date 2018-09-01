@@ -54,7 +54,7 @@ however sometimes the request could take long which might lead to a timeout beca
 > hammerjs event bubbling
 
 the event propagation in hammerjs is a f*cken mess, so to get around the interference of the manager gestures and the outside world, inside the method you've bound to `hammerjs` or `vue-touch` add
-```
+```js
 let test = [...e.target.classList].some((e) => {
   return e.match(new RegExp(/(__stack|__sidebar).*/g))
 })
