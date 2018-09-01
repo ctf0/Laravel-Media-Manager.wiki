@@ -59,7 +59,7 @@ the event propagation in hammerjs is a f*cken mess, so to get around the interfe
 checkForHammerEvent() {
     return new Promise((resolve, reject) => {
         // check for event
-        EventHub.listen('stopPropagate', () => {
+        EventHub.listen('stopHammerPropagate', () => {
             return resolve()
         })
 
