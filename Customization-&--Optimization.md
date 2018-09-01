@@ -48,3 +48,13 @@ however sometimes the request could take long which might lead to a timeout beca
 ```html
 <v-touch :options="{cssProps: {userSelectString: true }} 
 ```
+
+<br>
+
+> hammerjs event bubbling
+
+the event propagation in hammerjs is a f*cken mess, so to get around the interference of the manager gestures and the outside world, add
+```
+if (e.target.classList.contains('__stack-files')) return
+```
+to any method you've bound to `hammerjs` or `vue-touch`
