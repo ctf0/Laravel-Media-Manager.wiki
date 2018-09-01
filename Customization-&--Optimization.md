@@ -53,14 +53,26 @@ however sometimes the request could take long which might lead to a timeout beca
 
 > hammerjs event bubbling
 
-the event propagation in hammerjs is a f*cken mess, so to get around the interference of the manager gestures and the outside world, inside the method you've bound to `hammerjs` or `vue-touch` add
+the event propagation in hammerjs is a f*cken mess, so to get around the interference of the manager gestures and the outside world
+- first create a helper method
 ```js
-let stop = false
-EventHub.listen('mm-stopPropagate', () => {
-  stop = true
-})
+checkForHammerEvent() {
+    return new Promise((resolve, reject) => {
+        // check for event
+        EventHub.listen('stopPropagate', () => {
+            return resolve()
+        })
 
-if (!stop) {
-  // do your thing
+        // fall back
+        setTimeout(() => {
+            return reject()
+        }, 50)
+    })
 }
+```
+- next inside the method you've bound to `hammerjs` or `vue-touch` add
+```js
+return this.checkForHammerEvent().catch(() => {
+   // do you thing
+})
 ```
