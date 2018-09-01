@@ -73,6 +73,6 @@ checkForHammerEvent() {
 - next inside the method you've bound to `hammerjs` or `vue-touch` add
 ```js
 return this.checkForHammerEvent().catch(() => {
-   // do you thing
+   // do your thing
 })
 ```
