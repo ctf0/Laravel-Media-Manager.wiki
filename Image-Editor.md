@@ -27,7 +27,7 @@ so every time you save an image
 
 - gif editing is not supported https://github.com/fengyuanchen/cropperjs/issues/45 😢
 
-- i don't know how to apply the filters as in the [camanjs example](http://camanjs.com/examples/), so any help is appreciated.
+- i don't know how to apply the filters as in the [camanjs example](http://camanjs.com/examples/)[repo](https://github.com/meltingice/CamanJS-Site), so any help is appreciated.
 
 - lastly, if anyone knows a better alternative for CamanJs which seems abandoned, PRs are welcome or open a ticket with an implementation demo and i will add it. 
 
