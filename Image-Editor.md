@@ -1,6 +1,6 @@
 [![](https://user-images.githubusercontent.com/7388088/36302642-dac4f2be-1311-11e8-96dd-7fed1ef199ec.jpg)](https://user-images.githubusercontent.com/7388088/36302642-dac4f2be-1311-11e8-96dd-7fed1ef199ec.jpg)
 
-> Starting from **v2.5.0**, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters [camanjs](https://github.com/meltingice/CamanJS) have.
+> Starting from **v2.5.0**, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters & presets [camanjs](https://github.com/meltingice/CamanJS) have.
 
 ## Optimize Edited Images On Save
 
