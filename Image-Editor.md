@@ -31,5 +31,4 @@ so every time you save an image
 
 ## Extra
 
-- https://github.com/fengyuanchen/cropperjs/issues/19
 - https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/replace-animated-gifs-with-video/
