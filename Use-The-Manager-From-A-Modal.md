@@ -44,7 +44,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 <example-comp inline-template>
     <div>
         {{-- manager --}}
-        <div v-if="inputName">@include('MediaManager::extras._modal')</div>
+        <div v-if="inputName">@include('MediaManager::extras.modal')</div>
 
         {{-- items selector --}}
         <media-modal item="cover" :name="inputName"></media-modal>
@@ -52,7 +52,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
         <media-modal item="links" :name="inputName" :multi="true"></media-modal>
 
         {{-- for editor --}}
-        @include('MediaManager::extras._editor')
+        @include('MediaManager::extras.editor')
 
         {{-- form --}}
         <form action="..." method="...">
@@ -123,7 +123,7 @@ in case you have an old value **"for example when editing an article and you wan
 ```blade
 @include('MediaManager::_manager', ['no_bulk'=>true])
 // or
-@include('MediaManager::extras._modal', ['no_bulk'=>true])
+@include('MediaManager::extras.modal', ['no_bulk'=>true])
 
 // and inside the partial use it like
 @if (isset($no_bulk))
