@@ -55,7 +55,7 @@ and you want to allow access to only `pdfs`, so the params would be
 > - in user profile edit page [Use The Manager From A Modal](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-From-A-Modal)
 > ```blade
 > <div v-if="inputName">
->     @include('MediaManager::extras._modal', ['restrict' => [
+>     @include('MediaManager::extras.modal', ['restrict' => [
 >         'path'        => "users/$user->id", 
 >         'uploadTypes' => ['image/*'], 
 >         'uploadsize'  => 2
