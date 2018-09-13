@@ -76,3 +76,8 @@ return this.checkForHammerEvent().catch(() => {
    // do your thing
 })
 ```
+<br>
+
+> uploading large files gives error
+
+dropzone by default allow files up to `256MB` but also php have restrictions for uploaded file size which is `128MB` so make sure to change it [google](https://www.google.com.eg/search?q=php+upload+limit&oq=php+upload+limit&aqs=chrome..69i57j0l5.3815j0j4&sourceid=chrome&ie=UTF-8)
