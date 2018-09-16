@@ -1,4 +1,9 @@
-> Starting from **v2.5.0**, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters & presets [camanjs](https://github.com/meltingice/CamanJS) have.
+> Starting from **v2.5.0**, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters & presets [camanjs](https://github.com/meltingice/CamanJS) have, except
+>   + Layers
+>   + Channels
+>   + Colorize
+>   + Curves
+>   + Fill Color
 
 ## Optimize Edited Images On Save
 
@@ -10,7 +15,7 @@ for example using [spatie/laravel-image-optimizer](https://github.com/spatie/lar
 // doesnt work with cloud disk 
 // https://github.com/spatie/laravel-image-optimizer/issues/40#issuecomment-356862905
 
-Event::listen('MMFileSaved', function ($file_path) {
+Event::listen('MMFileSaved', function ($file_path, $mime_type) {
     app(\Spatie\ImageOptimizer\OptimizerChain::class)->optimize($file_path);
 });
 ```
