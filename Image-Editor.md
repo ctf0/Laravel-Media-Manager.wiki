@@ -1,9 +1,9 @@
 > Starting from **v2.5.0**, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters & presets [camanjs](https://github.com/meltingice/CamanJS) have, except
 >   + Layers
 >   + Channels
->   + Colorize
+>   + Colorize *
 >   + Curves
->   + Fill Color
+>   + Fill Color *
 
 ## Optimize Edited Images On Save
 
