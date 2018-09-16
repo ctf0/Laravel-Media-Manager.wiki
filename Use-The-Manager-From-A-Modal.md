@@ -131,4 +131,4 @@ in case you have an old value **"for example when editing an article and you wan
 @endif
 ```
 
-- note that passing any arguments through the `_modal` partial will automatically be passed to `_manager`, so the usage remains the same.
+- note that passing any arguments through the `modal` partial will automatically be passed to `_manager`, so the usage remains the same.
