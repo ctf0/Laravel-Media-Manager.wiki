@@ -35,8 +35,11 @@ and thats it 👍 👏 🏆
 - for tinymce, the overlay has a very high & crazy `z-index` which would pretty much overlap anything, so to get around that you can use
     ```js
     document.addEventListener('DOMSubtreeModified', () => {
-      $('.modal-manager__Inmodal').length > 0
-        ? $('#mce-modal-block').css('z-index', 0)
-        : $('#mce-modal-block').css('z-index', 10)
+        let modal = document.getElementById('mce-modal-block')
+
+        if (modal) {
+            Array.from(document.querySelectorAll('.modal-manager__Inmodal')).length > 0
+                ? modal.style.zIndex = '0'
+                : modal.style.zIndex = '10'
     })
     ```
