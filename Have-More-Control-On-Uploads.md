@@ -11,7 +11,7 @@ so to achieve that a new config key is added
 'controller' => '\ctf0\MediaManager\Controllers\MediaController',
 
 // after
-'controller' => 'MyAwesomeController',
+'controller' => '\App\Http\Controllers\MyAwesomeController',
 ```
 
 which you can use to switch the package controller to a custom one of your own, ex.
