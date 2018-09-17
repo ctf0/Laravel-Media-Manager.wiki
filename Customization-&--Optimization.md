@@ -58,14 +58,19 @@ the event propagation in hammerjs is a f*cken mess, so to get around the interfe
 ```js
 checkForHammerEvent() {
     return new Promise((resolve, reject) => {
+        let test = false
+
         // check for event
         EventHub.listen('stopHammerPropagate', () => {
+            test = true
             return resolve()
         })
 
         // fall back
         setTimeout(() => {
-            return reject()
+            if (!test) {
+                return reject()
+            }
         }, 50)
     })
 }
