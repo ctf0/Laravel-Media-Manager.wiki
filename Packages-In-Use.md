@@ -24,4 +24,4 @@
 | [plyr](https://github.com/sampotts/plyr)                                          | a better media player **"media"**                  |
 | [cropperjs](https://github.com/fengyuanchen/cropperjs)                            | image editor                                       |
 | [camanjs](http://camanjs.com/) **(cdn)**                                          | image editor **"effects"**                         |
-| [vue-twentytwenty](https://github.com/mhayes/vue-twentytwenty)                    | image editor **"diff"**                            |
+| [vue-image-compare](https://github.com/marcincichocki/vue-image-compare)          | image editor **"diff"**                            |
