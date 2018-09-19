@@ -55,19 +55,30 @@ however sometimes the request could take long which might lead to a timeout beca
 
 the event propagation in hammerjs is a f*cken mess, so to get around the interference of the manager gestures and the outside world
 - first create a helper method
+  - btw you can instead turn the below into a [global mixin](https://vuejs.org/v2/guide/mixins.html#Global-Mixin)
 ```js
-checkForHammerEvent() {
-    return new Promise((resolve, reject) => {
-        // check for event
-        EventHub.listen('stopHammerPropagate', () => {
-            return resolve()
-        })
+data() {
+    return {
+        stopHammerPropagateFired: false
+    }
+},
+methods: {
+    checkForHammerEvent() {
+        return new Promise((resolve, reject) => {
+            // check for event
+            EventHub.listen('stopHammerPropagate', () => {
+                this.stopHammerPropagateFired = true
+                return resolve()
+            })
 
-        // fall back
-        setTimeout(() => {
-            return reject()
-        }, 50)
-    })
+            // fall back
+            setTimeout(() => {
+                if (!this.stopHammerPropagateFired) {
+                    return reject()
+                }
+            }, 50)
+        })
+    }
 }
 ```
 - next inside the method you've bound to `hammerjs` or `vue-touch` add
@@ -76,6 +87,7 @@ return this.checkForHammerEvent().catch(() => {
    // do your thing
 })
 ```
+
 <br>
 
 > uploading large files gives error
