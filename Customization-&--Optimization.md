@@ -17,7 +17,9 @@ add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf
 
 > if you don't care about the animation for **( loading files / ajax call failed / no files found / no search items found )**
 
-you can simply comment out this [line](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L59)
+- also if [`save-data mode`](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/save-data/) is on we wont load it which saves you about [200kb or something](https://bundlephobia.com/result?p=lottie-web@5.3.1)
+
+you can simply comment out this [line](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L61)
 
 <br>
 
