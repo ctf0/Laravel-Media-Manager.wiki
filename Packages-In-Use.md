@@ -1,4 +1,4 @@
-## Main
+## # Main
 |                                      library                                      |                    description                     |
 |-----------------------------------------------------------------------------------|----------------------------------------------------|
 | [vue](https://github.com/vuejs/vue)                                               | Main                                               |
@@ -11,7 +11,9 @@
 | [cropperjs](https://github.com/fengyuanchen/cropperjs)                            | image editor                                       |
 | [camanjs](http://camanjs.com/) **(cdn)**                                          | image editor **"effects"**                         |
 
-## Helpers
+<br>
+
+## # Helpers
 |                                  library                                   |                    description                     |
 |----------------------------------------------------------------------------|----------------------------------------------------|
 | [vue-ls](https://github.com/RobinCK/vue-ls)                                | local storage **"history layer"**                  |
