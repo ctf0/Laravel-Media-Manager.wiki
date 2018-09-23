@@ -32,3 +32,4 @@
 | [bodymovin/lottie](https://github.com/airbnb/lottie-web)                   | loading animation                                  |
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)    | programmatic file download                         |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)         | reliable smooth scrolling                          |
+| [vue-list-rendered](https://github.com/ctf0/vue-list-rendered)             | hook into v-for                                    |
