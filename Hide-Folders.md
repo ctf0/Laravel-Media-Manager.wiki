@@ -17,3 +17,6 @@ and you want to hide both `others` & `users/testing`, so the param would be
 ```
 
 - the passed param have to be an `array` of items <u>not</u> a string
+
+> ## Ps:
+make sure to refresh the cache when u switch this mode on or off
