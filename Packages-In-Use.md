@@ -24,7 +24,7 @@
 | [vue-awesome](https://github.com/Justineo/vue-awesome)                     | font-awesome icons **"svg icons on demand"**       |
 | [vue-touch](https://github.com/vuejs/vue-touch/tree/next)                  | touch support                                      |
 | [vue-input-autowidth](https://github.com/syropian/vue-input-autowidth)     | resize input dynamically **"global search panel"** |
-| [vue-image-compare](https://github.com/marcincichocki/vue-image-compare)   | image editor **"diff"**                            |
+| [vue-image-compare2](https://github.com/Shuunen/vue-image-compare)         | image editor **"diff"**                            |
 | [vue-list-rendered](https://github.com/ctf0/vue-list-rendered)             | hook into v-for                                    |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval)                  | indexedDb **"cache layer"**                        |
 | [fuse.js](https://github.com/krisk/fuse/)                                  | fuzzy search **"global search"**                   |
