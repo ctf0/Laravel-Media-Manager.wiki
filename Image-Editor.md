@@ -4,6 +4,8 @@
 >   + Colorize *
 >   + Curves
 >   + Fill Color *
+>
+> as well as a comparison tool that supports `zoom & drag` thanx to [vue-image-compare](https://github.com/Shuunen/vue-image-compare)
 
 ## Optimize Edited Images On Save
 
