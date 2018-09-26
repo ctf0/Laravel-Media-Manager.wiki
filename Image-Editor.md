@@ -1,11 +1,18 @@
-> Starting from **v2.5.0**, we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters & presets [camanjs](https://github.com/meltingice/CamanJS) have, except
+> ## **v2.5.0**
+> we now have a full image editor that can **"crop, zoom, flip, rotate"**, pretty much everything [cropperjs](https://fengyuanchen.github.io/photo-editor/) offers + almost all of the filters of [camanjs](https://github.com/meltingice/CamanJS)
+>
+> ## **v3.2.5**
+>
+> [camanjs](https://github.com/meltingice/CamanJS) presets are added , except
 >   + Layers
 >   + Channels
 >   + Colorize *
 >   + Curves
 >   + Fill Color *
 >
-> as well as a comparison tool that supports `zoom & drag` thanx to [vue-image-compare](https://github.com/Shuunen/vue-image-compare)
+> ## **v3.2.7** 
+>
+> image comparison tool that supports `zoom & drag` thanx to [vue-image-compare](https://github.com/Shuunen/vue-image-compare)
 
 ## Optimize Edited Images On Save
 
