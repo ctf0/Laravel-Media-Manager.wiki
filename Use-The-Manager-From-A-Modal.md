@@ -40,6 +40,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 <br>
 
 - in your view
+ + `inputName` is reserved for the manager **"dont change it"**
 ```vue
 <example-comp inline-template>
     <div>
@@ -71,9 +72,11 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 
             {{-- links --}}
             <section>
-                <template v-for="item in links">
-                    <input type="text" name="links[]" :value="item"/>
-                </template>
+                <input v-for="item in links"
+                    :key="item"
+                    :value="item"
+                    type="text" 
+                    name="links[]"/>
 
                 <button @click="toggleModalFor('links')">select gallery links</button>
             </section>
