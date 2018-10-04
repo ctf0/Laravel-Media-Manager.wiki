@@ -40,7 +40,7 @@ Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
 <br>
 
 - in your view
- + `inputName` is reserved for the manager **"dont change it"**
+   + `inputName` is reserved for the manager **"dont change it"**
 ```vue
 <example-comp inline-template>
     <div>
