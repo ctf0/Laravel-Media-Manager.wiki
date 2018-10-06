@@ -1,5 +1,18 @@
 > ### SqLite Must Be Installed.
-> however to use a different db, plz [check](https://github.com/ctf0/Laravel-Media-Manager/issues/47)
+>&nbsp;
+> ### `v3.2.9`
+> a migration file is added for those who dont like to use sqlite, all you need to do is
+> - after installation use `php artisan migrate`
+> - remove `storage/logs/MediaManager.sqlite`
+> - under `config/database.php` add a new connection
+> ```php
+> 'mediamanager' => [
+>      'driver'   => 'mysql', // or whatever you want
+>      'database' => env('DB_DATABASE'),
+> ]
+> ```
+
+<br>
 
 A new option for locking file/folder was added which basically disable **move/rename/delete/edit** for that item, if the item was a `folder` you won't be able to move items into it as well **BUT** you still can move to its nested folders.
 
