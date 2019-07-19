@@ -7,8 +7,12 @@
 > - under `config/database.php` add a new connection
 > ```php
 > 'mediamanager' => [
->      'driver'   => 'mysql', // or whatever you want
->      'database' => env('DB_DATABASE'),
+>       'driver'   => 'mysql', // or whatever you want
+>       'database' => env('DB_DATABASE'),
+>       'host'     => env('DB_HOST', '127.0.0.1'),
+>       'port'     => env('DB_PORT', '3306'),
+>       'username' => env('DB_USERNAME', 'forge'),
+>       'password' => env('DB_PASSWORD', ''),
 > ]
 > ```
 
