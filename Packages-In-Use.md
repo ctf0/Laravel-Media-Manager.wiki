@@ -17,11 +17,11 @@
 |----------------------------------------------------------------------------|----------------------------------------------------|
 | [vue-ls](https://github.com/RobinCK/vue-ls)                                | local storage **"history layer"**                  |
 | [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed) | Async file preview **"image cache / audio cover"** |
-| [vue-tippy](https://github.com/KABBOUCHI/vue-tippy)                        | tooltips                                           |
+| [vue-tippy](https://github.com/KABBOUCHI/vue-tippy/tree/v1)                | tooltips                                           |
 | [vue2-filters](https://github.com/freearhey/vue2-filters)                  | filter by                                          |
 | [vue-notif](https://github.com/ctf0/vue-notif)                             | notifications card                                 |
 | [vue-clipboard2](https://github.com/Inndy/vue-clipboard2)                  | copy to clipboard **"item link"**                  |
-| [vue-awesome](https://github.com/Justineo/vue-awesome)                     | font-awesome icons **"svg icons on demand"**       |
+| [vue-awesome](https://github.com/Justineo/vue-awesome/tree/2.x)            | font-awesome icons **"svg icons on demand"**       |
 | [vue-touch](https://github.com/vuejs/vue-touch/tree/next)                  | touch support                                      |
 | [vue-input-autowidth](https://github.com/syropian/vue-input-autowidth)     | resize input dynamically **"global search panel"** |
 | [vue-image-compare2](https://github.com/Shuunen/vue-image-compare)         | image editor **"diff"**                            |
