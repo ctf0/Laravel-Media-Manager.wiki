@@ -11,12 +11,6 @@ add `__stack-files-reverse` class to the manager [wrapping div](https://github.c
 add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L53) 
 
 <br>
-
-> to remove scroll bars on windows
-
-add `hide-native-scrollbar` class to the manager [component div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L3)
-
-<br>
 <br>
 
 # Optimization
