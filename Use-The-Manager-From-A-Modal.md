@@ -35,7 +35,7 @@ export default {
 
 - register the component
 ```js
-Vue.component('ExampleComp', require('./path/to/ExampleComp.vue'))
+Vue.component('ExampleComp', require('./path/to/ExampleComp.vue').default)
 ```
 <br>
 
