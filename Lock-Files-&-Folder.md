@@ -1,14 +1,8 @@
-> ### SqLite Must Be Installed.
->&nbsp;
-> ### `v3.2.9`
-> a migration file is added for those who dont like to use sqlite, all you need to do is
-> - after installation use `php artisan migrate`
-> - remove `storage/logs/MediaManager.sqlite`
 > - under `config/database.php` add a new connection
 > ```php
 > 'mediamanager' => [
 >       'driver'   => 'mysql', // or whatever you want
->       'database' => env('DB_DATABASE'),
+>       'database' => env('DB_DATABASE'), // or database_path('MediaManager.sqlite')
 >       'host'     => env('DB_HOST'),
 >       'port'     => env('DB_PORT'),
 >       'username' => env('DB_USERNAME'),
