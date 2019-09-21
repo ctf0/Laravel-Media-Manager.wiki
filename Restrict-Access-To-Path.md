@@ -58,7 +58,7 @@ and you want to allow access to only `pdfs`, so the params would be
 >     @include('MediaManager::extras.modal', ['restrict' => [
 >         'path'        => "users/$user->id", 
 >         'uploadTypes' => ['image/*'], 
->         'uploadsize'  => 2
+>         'uploadSize'  => 2
 >     ]])
 > </div>
 > ```
@@ -76,7 +76,7 @@ and you want to allow access to only `pdfs`, so the params would be
 >     + navigation
 >     + global search
 
-#### when `uploadTypes or uploadsize` is used
+#### when `uploadTypes or uploadSize` is used
 > - disable
 >     + upload from url
 
