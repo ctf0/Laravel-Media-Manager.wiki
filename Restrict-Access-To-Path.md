@@ -17,7 +17,7 @@ and you want to allow access to only `pdfs`, so the params would be
 @include('MediaManager::_manager', ['restrict' => [
     'path' => 'users/admin/pdfs', 
     'uploadTypes' => ['image/*', 'application/pdf'], // mime-types
-    'uploadsize' => 5 // in MB
+    'uploadSize' => 5 // in MB
 ]])
 ```
 
