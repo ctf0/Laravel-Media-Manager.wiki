@@ -26,6 +26,7 @@
 | [vue-input-autowidth](https://github.com/syropian/vue-input-autowidth)            | resize input dynamically **"global search panel"** |
 | [vue-image-compare2](https://github.com/Shuunen/vue-image-compare)                | image editor **"diff"**                            |
 | [vue-list-rendered](https://github.com/ctf0/vue-list-rendered)                    | hook into v-for                                    |
+| [vue-focuspoint-component](https://github.com/EvodiaAut/vue-focuspoint-component) | get focal point for file upload                    |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | indexedDb **"cache layer"**                        |
 | [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search **"global search"**                   |
 | [date-fns](https://github.com/date-fns/date-fns)                                  | date utility **"cache layer"**                     |
@@ -33,4 +34,3 @@
 | [bodymovin/lottie](https://github.com/airbnb/lottie-web)                          | loading animation                                  |
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | programmatic file download                         |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth scrolling                          |
-| [vue-focuspoint-component](https://github.com/EvodiaAut/vue-focuspoint-component) | get focal point for file upload                    |
