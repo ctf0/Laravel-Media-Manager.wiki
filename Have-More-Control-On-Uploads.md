@@ -63,7 +63,7 @@ protected function allowUpload($file = null)
  *
  * @return $file
  */
-protected function optimizeUpload(UploadedFile $file, $file_options)
+protected function optimizeUpload(UploadedFile $file)
 {
     app(\Spatie\ImageOptimizer\OptimizerChain::class)->optimize($file->getPathname());
 
