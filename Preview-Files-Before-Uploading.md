@@ -10,3 +10,5 @@ this requires `preview_files_before_upload` to be enabled, currently supported f
 
 - we currently support sending
    - focal points (which are calculated from the top left `x:0, y:0`) this works perfectly with [spatie/image](https://docs.spatie.be/image/v1/image-manipulations/resizing-images/#focal-crop)
+   - width & height
+   - description
