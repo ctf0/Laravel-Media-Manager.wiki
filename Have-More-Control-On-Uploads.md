@@ -59,11 +59,12 @@ protected function allowUpload($file = null)
 /**
  * do something to file b4 its saved to the server.
  *
-* @param (Symfony\Component\HttpFoundation\File\UploadedFile) $file
+ * @param (Symfony\Component\HttpFoundation\File\UploadedFile) $file
+ * @param array                                                $file_options
  *
  * @return $file
  */
-protected function optimizeUpload(UploadedFile $file)
+protected function optimizeUpload(UploadedFile $file, $file_options)
 {
     app(\Spatie\ImageOptimizer\OptimizerChain::class)->optimize($file->getPathname());
 
