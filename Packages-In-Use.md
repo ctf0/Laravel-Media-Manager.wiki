@@ -1,4 +1,5 @@
 ## # Main
+
 | library                                                                           | description                       |
 |-----------------------------------------------------------------------------------|-----------------------------------|
 | [vue](https://github.com/vuejs/vue)                                               | Main                              |
@@ -13,6 +14,7 @@
 <br>
 
 ## # Helpers
+
 | library                                                                           | description                                        |
 |-----------------------------------------------------------------------------------|----------------------------------------------------|
 | [vue-ls](https://github.com/RobinCK/vue-ls)                                       | local storage **"history layer"**                  |
@@ -27,6 +29,7 @@
 | [vue-image-compare2](https://github.com/Shuunen/vue-image-compare)                | image editor **"diff"**                            |
 | [vue-list-rendered](https://github.com/ctf0/vue-list-rendered)                    | hook into v-for                                    |
 | [vue-focuspoint-component](https://github.com/EvodiaAut/vue-focuspoint-component) | get focal point for file upload                    |
+| [portal-vue](https://github.com/linusborg/portal-vue)                             | render html outside component **"upload options"** |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | indexedDb **"cache layer"**                        |
 | [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search **"global search"**                   |
 | [date-fns](https://github.com/date-fns/date-fns)                                  | date utility **"cache layer"**                     |
