@@ -53,7 +53,7 @@ protected function allowUpload($file = null)
 > ### `v3.1.0`  
 > auto optimize the uploaded file same as the middleware but with more control
 
-- if you were using any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), the user were going to stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor **optimizeUpload()** is added so you can do exactly the same but after you've checked for the allowance.
+- if you were using any [auto image optimizer](https://github.com/spatie/laravel-image-optimizer#using-the-middleware), the user was going to stay on hold until all the uploads are optimized just to find out that he is not allowed to upload any, therefor **optimizeUpload()** is added so you can do exactly the same but after you've checked for the allowance.
 
 ```php
 /**
