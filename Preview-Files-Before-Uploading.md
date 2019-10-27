@@ -1,6 +1,6 @@
 this requires `preview_files_before_upload` to be enabled, currently supported features
 - add more files or remove selected
-- add extra/custom attributes to be used later for uploaded files ex.focal points
+- add custom attributes ex.focal points
 
 <br>
 
