@@ -22,12 +22,12 @@ this requires `preview_files_before_upload` to be enabled, currently supported f
         >
         > [
         >     'focalPoint' => [
-        >         'x' => 27,
-        >         'y' => 65,
+        >         'x' => 45,
+        >         'y' => 50,
         >     ],
         >     'dimensions' => [
-        >         'w' => 800,
-        >         'h' => 600,
+        >         'w' => 4000,
+        >         'h' => 6000,
         >     ],
         >     'description' => 'yolo',
         >     'extra'       => [
