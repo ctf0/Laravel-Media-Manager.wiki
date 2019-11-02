@@ -1,3 +1,7 @@
+[![1](https://user-images.githubusercontent.com/7388088/68063275-50e8fe80-fd18-11e9-93eb-41be27b0b255.png)](https://user-images.githubusercontent.com/7388088/68063275-50e8fe80-fd18-11e9-93eb-41be27b0b255.png)
+[![2](https://user-images.githubusercontent.com/7388088/68063274-50506800-fd18-11e9-857e-2770ee7ff9ee.png)](https://user-images.githubusercontent.com/7388088/68063274-50506800-fd18-11e9-857e-2770ee7ff9ee.png)
+
+
 this requires `preview_files_before_upload` to be enabled, currently supported features
 
 - add more files or remove selected
