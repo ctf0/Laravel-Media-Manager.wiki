@@ -32,8 +32,12 @@ this requires `preview_files_before_upload` to be enabled, currently supported f
         >     'description' => 'yolo',
         >     'extra'       => [
         >         0 => [
+        >             'name' => 'tag',
+        >             'data' => 'awesome',
+        >         ],
+        >         1 => [
         >             'name' => 'hello',
-        >             'data' => 'there',
+        >             'data' => 'world',
         >         ],
         >     ],
         > ]
