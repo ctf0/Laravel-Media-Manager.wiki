@@ -29,9 +29,8 @@
 | [vue-image-compare2](https://github.com/Shuunen/vue-image-compare)                | image editor **"diff"**                            |
 | [vue-list-rendered](https://github.com/ctf0/vue-list-rendered)                    | hook into v-for                                    |
 | [vue-focuspoint-component](https://github.com/EvodiaAut/vue-focuspoint-component) | focal point **"upload options"**                   |
-| [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | indexedDb **"cache layer"**                        |
+| [vue-infinite-loading](https://github.com//PeachScript/vue-infinite-loading)      | auto load extra files on scroll                    |
 | [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search **"global search"**                   |
-| [date-fns](https://github.com/date-fns/date-fns)                                  | date utility **"cache layer"**                     |
 | [keycode](https://github.com/timoxley/keycode)                                    | handle **"shortcuts"**                             |
 | [bodymovin/lottie](https://github.com/airbnb/lottie-web)                          | loading animation                                  |
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | programmatic file download                         |
