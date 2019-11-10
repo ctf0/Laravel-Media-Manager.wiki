@@ -79,8 +79,3 @@ and you want to allow access to only `pdfs`, so the params would be
 #### when `uploadTypes or uploadSize` is used
 > - disable
 >     + upload from url
-
-<br>
-
-> ## Ps:
-make sure to refresh the cache when u switch this mode on or off
