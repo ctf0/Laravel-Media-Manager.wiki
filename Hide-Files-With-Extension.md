@@ -4,7 +4,7 @@ incase you want to hide some files from the manager.
 so to use it, just pass a param with the extensions you want to hide
 
 ```blade
-@include('MediaManager::_manager', ['hideExt'=>['svg']])
+@include('MediaManager::_manager', ['hideExt' => ['svg']])
 ```
 
 - the passed param have to be an `array` of items <u>not</u> a string.
