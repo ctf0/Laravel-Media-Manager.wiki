@@ -2,13 +2,13 @@
 
 > to change the sidebar location from "right > left" or vise versa
 
-add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L53)
+add `__stack-files-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L56)
 
 <br>
 
 > to change the breadcrumb bar location from "top > bottom" or vise versa
 
-add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L53) 
+add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/_manager.blade.php#L56) 
 
 <br>
 <br>
@@ -19,7 +19,7 @@ add `__stack-reverse` class to the manager [wrapping div](https://github.com/ctf
 
 - also if [`save-data mode`](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/save-data/) is on we wont load it which saves you about [200kb or something](https://bundlephobia.com/result?p=lottie-web@5.3.1)
 
-you can simply comment out this [line](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L61)
+you can simply comment out this [line](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js#L65)
 
 <br>
 
