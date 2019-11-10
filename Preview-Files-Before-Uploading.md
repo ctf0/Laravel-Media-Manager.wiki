@@ -2,7 +2,7 @@
 [![2](https://user-images.githubusercontent.com/7388088/68063274-50506800-fd18-11e9-857e-2770ee7ff9ee.png)](https://user-images.githubusercontent.com/7388088/68063274-50506800-fd18-11e9-857e-2770ee7ff9ee.png)
 
 
-this requires [`preview_files_before_upload`](https://github.com/ctf0/Laravel-Media-Manager/blob/9ccf559c10479ab2d8f73add45467f4843146164/src/config/mediaManager.php#L125) to be enabled, currently supported features
+this requires [`preview_files_before_upload`](https://github.com/ctf0/Laravel-Media-Manager/blob/fd3cab2ddc8715546e0f2dc4ded12e4f192aac1e/src/config/mediaManager.php#L105) to be enabled, currently supported features
 
 - add more files or remove selected
 - add custom attributes ex.focal points
