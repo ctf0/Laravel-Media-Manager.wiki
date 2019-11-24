@@ -5,3 +5,5 @@ A new option for locking file/folder was added which basically disable **move/re
 - locking a folder doesnt lock its content, which means you can still do any operation on any of its children.
 
 - folder with locked items cant be deleted until all of its content are unlocked.
+
+- locked items are automatically excluded from "delete & move" operations 
