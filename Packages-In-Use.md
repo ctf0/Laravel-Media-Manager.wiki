@@ -6,7 +6,7 @@
 | [axios](https://github.com/axios/axios)                                           | HTTP client                       |
 | [dropzone](https://github.com/enyo/dropzone)                                      | upload manager                    |
 | [laravel-echo](https://laravel.com/docs/5.5/broadcasting#installing-laravel-echo) | WebSockets                        |
-| [jsmediatags](https://github.com/aadsm/jsmediatags) **(cdn)**                     | get audio files data **"media"**  |
+| [music-metadata](https://github.com/Borewit/music-metadata-browser)               | get audio files data **"media"**  |
 | [plyr](https://github.com/sampotts/plyr)                                          | a better media player **"media"** |
 | [cropperjs](https://github.com/fengyuanchen/cropperjs)                            | image editor                      |
 | [camanjs](http://camanjs.com/) **(cdn)**                                          | image editor **"effects"**        |
