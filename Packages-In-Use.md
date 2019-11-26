@@ -18,7 +18,7 @@
 | library                                                                           | description                                        |
 |-----------------------------------------------------------------------------------|----------------------------------------------------|
 | [vue-ls](https://github.com/RobinCK/vue-ls)                                       | local storage **"history layer"**                  |
-| [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | Async file preview **"image cache / audio cover"** |
+| [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | **"audio meta data"**                              |
 | [vue-tippy](https://github.com/KABBOUCHI/vue-tippy/tree/v1)                       | tooltips                                           |
 | [vue2-filters](https://github.com/freearhey/vue2-filters)                         | filter by                                          |
 | [vue-notif](https://github.com/ctf0/vue-notif)                                    | notifications card                                 |
@@ -36,3 +36,4 @@
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | programmatic file download                         |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth scrolling                          |
 | [worker-loader](https://github.com/webpack-contrib/worker-loader)                 | webworkers                                         |
+| [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | IndexedDB **"audio data cache layer"**             |
