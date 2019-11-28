@@ -69,11 +69,6 @@ and you want to allow access to only `pdfs`, so the params would be
 
 #### when the `path param` is used
 > - disable
->     + new-folder btn
->     + move/copy btn
->     + breadcrumb/path bar
->     + folders
->     + navigation
 >     + global search
 
 #### when `uploadTypes or uploadSize` is used
