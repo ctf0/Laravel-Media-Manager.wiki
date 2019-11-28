@@ -18,7 +18,6 @@
 | library                                                                           | description                                        |
 |-----------------------------------------------------------------------------------|----------------------------------------------------|
 | [vue-ls](https://github.com/RobinCK/vue-ls)                                       | local storage **"history layer"**                  |
-| [vue-async-computed](https://github.com/foxbenjaminfox/vue-async-computed)        | **"audio meta data"**                              |
 | [vue-tippy](https://github.com/KABBOUCHI/vue-tippy/tree/v1)                       | tooltips                                           |
 | [vue2-filters](https://github.com/freearhey/vue2-filters)                         | filter by                                          |
 | [vue-notif](https://github.com/ctf0/vue-notif)                                    | notifications card                                 |
