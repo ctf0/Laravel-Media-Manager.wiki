@@ -18,3 +18,4 @@
 - [Use The Manager From A Modal](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-From-A-Modal)
 - [Use The Manager With Any WYSIWYG Editor](https://github.com/ctf0/Laravel-Media-Manager/wiki/Use-The-Manager-With-Any-WYSIWYG-Editor) **"JS"**
 - [Preview Files Before Uploading](https://github.com/ctf0/Laravel-Media-Manager/wiki/Preview-Files-Before-Uploading)
+- [Move/Copy](https://github.com/ctf0/Laravel-Media-Manager/wiki/Movable-List)
