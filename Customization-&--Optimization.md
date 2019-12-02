@@ -33,7 +33,7 @@ you can also download & add as many more as you want to your setup inside _**"re
 
 > when changing the storage disk
 
-make sure to clear both `local storage & IndexedDb` in the browser storage to avoid errors of previously visited folders which won't be available. **"long pressing the manager refresh button does that for you"**
+make sure to clear both `local storage` in the browser storage to avoid errors of previously visited folders which won't be available. **"long pressing the manager refresh button does that for you"**
 
 <br>
 
