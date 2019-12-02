@@ -8,7 +8,7 @@ etc..**
 so to achieve that a new config key is added
 ```php
 // before
-'controller' => '\ctf0\MediaManager\Controllers\MediaController',
+'controller' => '\ctf0\MediaManager\App\Controllers\MediaController',
 
 // after
 'controller' => '\App\Http\Controllers\MyAwesomeController',
@@ -20,7 +20,7 @@ which you can use to switch the package controller to a custom one of your own, 
 
 namespace App\Http\Controllers;
 
-use ctf0\MediaManager\Controllers\MediaController;
+use ctf0\MediaManager\App\Controllers\MediaController;
 
 class MyAwesomeController extends MediaController
 {
