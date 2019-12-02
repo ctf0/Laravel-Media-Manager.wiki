@@ -26,7 +26,6 @@
 | [vue-touch](https://github.com/vuejs/vue-touch/tree/next)                         | touch support                                      |
 | [vue-input-autowidth](https://github.com/syropian/vue-input-autowidth)            | resize input dynamically **"global search panel"** |
 | [vue-image-compare2](https://github.com/Shuunen/vue-image-compare)                | image editor **"diff"**                            |
-| [vue-list-rendered](https://github.com/ctf0/vue-list-rendered)                    | hook into v-for                                    |
 | [vue-focuspoint-component](https://github.com/EvodiaAut/vue-focuspoint-component) | focal point **"upload options"**                   |
 | [vue-infinite-loading](https://github.com//PeachScript/vue-infinite-loading)      | auto load extra files on scroll                    |
 | [fuse.js](https://github.com/krisk/fuse/)                                         | fuzzy search **"global search"**                   |
