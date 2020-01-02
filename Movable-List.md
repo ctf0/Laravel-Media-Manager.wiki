@@ -2,7 +2,7 @@ Starting from **v3.6.0** we now have the ability to copy/move files similar to t
 
 ### # The Little Twist
 
-most of the file manager have a one big limitation which is that you cant move/copy files from multiple places to a different directory in one go "except when using search" which is a bummer.
+most of the file manager have a one big limitation which is that you cant move/copy files from multiple places to a different directory in one go "except when using search 🤦‍♂".
 
 which we used to have but not anymore as now you can navigate to any number of directories and add any number of files/folders to the movable list `the shopping cart icon @ the right bottom` then simply go the directory where you want to paste those files and the manager will take care of the rest.
 
