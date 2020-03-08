@@ -1,5 +1,16 @@
-> ## Update<br>
-> in `v2.5.8` things has slightly changed so instead of loading a separate copy of the manager for each input, we now load it once, example updated to reflect the new changes.
+> ### `v2.5.8`
+> things has slightly changed so instead of loading a separate copy of the manager for each input, we now load it once, example updated to reflect the new changes.
+>
+> ### `v3.6.6`
+> the `media-modal` component can now take a `restrict` prop same as [Restrict Access To Path](https://github.com/ctf0/Laravel-Media-Manager/wiki/Restrict-Access-To-Path) "issues/139" ex.
+> ```blade
+> <media-modal :restrict="{
+>    'path' => 'users/admin/pdfs', 
+>    'uploadTypes' => ['image/*', 'application/pdf'],
+>    'uploadSize' => 5
+> }" etc..></media-modal>
+> ```
+
 
 <br>
 
@@ -18,7 +29,7 @@ export default {
 
     // the inputs we want to use the manager for
     // in our case they are the article 'cover' & 'gallery'
-    // for multi-selected files links "https://github.com/ctf0/Laravel-Media-Manager/issues/40#issuecomment-382416243"
+    // for multi-selected files links "issues/40"
     // 
     // for usage with an editor "wysiwyg" only, you dont need this part 
     data() {
