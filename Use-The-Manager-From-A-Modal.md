@@ -2,7 +2,7 @@
 > things has slightly changed so instead of loading a separate copy of the manager for each input, we now load it once, example updated to reflect the new changes.
 >
 > ### `v3.6.6`
-> the `media-modal` component can now take a `restrict` prop same as [Restrict Access To Path](https://github.com/ctf0/Laravel-Media-Manager/wiki/Restrict-Access-To-Path) ex.
+> the `media-modal` component can now take a `restrict` prop same as [Restrict Access To Path](https://github.com/ctf0/Laravel-Media-Manager/wiki/Restrict-Access-To-Path) _"issues/139"_ ex.
 > ```blade
 > <media-modal :restrict="{
 >    'path' => 'users/admin/pdfs', 
