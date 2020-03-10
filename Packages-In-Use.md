@@ -35,4 +35,4 @@
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth scrolling                          |
 | [worker-loader](https://github.com/webpack-contrib/worker-loader)                 | webworkers                                         |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | IndexedDB **"audio data cache layer"**             |
-| [annyang]https://github.com/TalAter/annyang)                                      | Speech recognition **"search"**                    |
+| [annyang](https://github.com/TalAter/annyang)                                      | Speech recognition **"search"**                    |
