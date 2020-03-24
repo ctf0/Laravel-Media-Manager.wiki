@@ -1,4 +1,5 @@
-Starting from **v3.6.0** we now have the ability to copy/move files similar to the native os files manager but with a little twist.
+> ## **v3.6.0**
+> we now have the ability to copy/move files similar to the native os files manager but with a little twist.
 
 ### # The Little Twist
 
