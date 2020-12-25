@@ -33,6 +33,5 @@
 | [bodymovin/lottie](https://github.com/airbnb/lottie-web)                          | loading animation                                  |
 | [Download-File-JS](https://github.com/PixelsCommander/Download-File-JS)           | programmatic file download                         |
 | [animated-scroll-to](https://github.com/Stanko/animated-scroll-to)                | reliable smooth scrolling                          |
-| [worker-loader](https://github.com/webpack-contrib/worker-loader)                 | webworkers                                         |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval)                         | IndexedDB **"audio data cache layer"**             |
 | [annyang](https://github.com/TalAter/annyang)                                      | Speech recognition **"search"**                    |
