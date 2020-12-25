@@ -2,7 +2,8 @@
 > - make sure that your parent view file mimics all the necessary `html, blade` logic in the [manager index file](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/views/media.blade.php) 
 > 
 > - remove any packages registration that you may already have in your app from [manager.js](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/resources/assets/js/manager.js) to avoid duplications and keep your files as small as possible.
-
+>
+> - if you are using the new `mix v6` also check [Laravel Mix V6 Setup](https://github.com/ctf0/Laravel-Media-Manager/wiki/Laravel-Mix-V6)
 ---
 
 - [Async Update The Manager](https://github.com/ctf0/Laravel-Media-Manager/wiki/Async-Update-The-Manager) **"WS"**
