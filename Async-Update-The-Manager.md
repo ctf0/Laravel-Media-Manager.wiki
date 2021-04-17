@@ -17,7 +17,7 @@ so to fix all of that we now use `websockets` through [laravel-echo](https://lar
 
 ## Notes
 
-- [enable_broadcasting](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/config/mediaManager.php#L95) must be on.
+- [enable_broadcasting](https://github.com/ctf0/Laravel-Media-Manager/blob/master/src/config/mediaManager.php#L102) must be on.
 
 - the manager broadcast use [->toOthers()](https://laravel.com/docs/5.6/broadcasting#only-to-others) to make sure the user don't get a double modification when he make any operation,  
 so in-order for that to work make sure that you [register `echo` after `axios`](https://github.com/ctf0/Laravel-Media-Manager/blob/eec2df66983f73c4909dce331466d06c28d8e732/src/resources/assets/js/manager.js#L39-L44), otherwise the laravel [defaults](https://github.com/laravel/echo/blob/8fc1968ef9a4f2fab5bb7110c963e5fc75f84ede/src/echo.ts#L69-L77) wont work.
