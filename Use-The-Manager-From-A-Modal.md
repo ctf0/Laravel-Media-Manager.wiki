@@ -5,9 +5,9 @@
 > the `media-modal` component can now take a `restrict` prop same as [Restrict Access To Path](https://github.com/ctf0/Laravel-Media-Manager/wiki/Restrict-Access-To-Path) _"issues/139"_ ex.
 > ```blade
 > <media-modal :restrict="{
->    'path' => 'users/admin/pdfs', 
->    'uploadTypes' => ['image/*', 'application/pdf'],
->    'uploadSize' => 5
+>    'path': 'users/admin/pdfs', 
+>    'uploadTypes': ['image/*', 'application/pdf'],
+>    'uploadSize': 5
 > }" etc..></media-modal>
 > ```
 
