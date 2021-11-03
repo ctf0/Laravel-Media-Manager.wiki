@@ -14,6 +14,12 @@ mix.webpackConfig({
             process : 'process/browser',
             Buffer  : ['buffer', 'Buffer']
         })
-    ]
+    ],
+    // https://github.com/ctf0/Laravel-Media-Manager/issues/174
+    resolve: {
+        alias: {
+            'vue$': 'vue/dist/vue.common.js' 
+        }
+    }
 })
 ```
